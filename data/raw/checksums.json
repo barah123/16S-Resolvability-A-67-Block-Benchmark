@@ -1,0 +1,1850 @@
+[
+  {
+    "tier": "development",
+    "file": "acinetobacter__Acinetobacter_baumannii.json",
+    "sha256": "bad5b7a9515673f78f5b53083cd3f01ac3382914ba24533b13eb681eca6e01ba",
+    "bytes": 106374
+  },
+  {
+    "tier": "development",
+    "file": "acinetobacter__Acinetobacter_calcoaceticus.json",
+    "sha256": "dff12f768329c1e0da01b8d014b668b9cc204227d539afd5923fad6027a1c053",
+    "bytes": 262929
+  },
+  {
+    "tier": "development",
+    "file": "acinetobacter__Acinetobacter_lwoffii.json",
+    "sha256": "079d4e0a239f375222dcb87b88da4bfc1cfa43d607237f019e4e842646ab1053",
+    "bytes": 196866
+  },
+  {
+    "tier": "development",
+    "file": "acinetobacter__Acinetobacter_nosocomialis.json",
+    "sha256": "d6f802c29f70f270a8063b26a9f77ad3a97bf8fa43ab5c8f3e4e7faa1e44e16a",
+    "bytes": 105266
+  },
+  {
+    "tier": "development",
+    "file": "acinetobacter__Acinetobacter_pittii.json",
+    "sha256": "02c3765ac892d9c2412d91e3b5cdbc24df14739c4ecf17c1101533167ef46893",
+    "bytes": 275382
+  },
+  {
+    "tier": "development",
+    "file": "aeromonas__Aeromonas_caviae.json",
+    "sha256": "70155e74cc3e18dbc16dec8399fc6c98658c3d2139e2cb8618c25face613c015",
+    "bytes": 179560
+  },
+  {
+    "tier": "development",
+    "file": "aeromonas__Aeromonas_hydrophila.json",
+    "sha256": "d4ddc35266e99a741ceb6da1d4eaa0e4e07533cac1ded36fbae32a78df07f620",
+    "bytes": 216455
+  },
+  {
+    "tier": "development",
+    "file": "aeromonas__Aeromonas_media.json",
+    "sha256": "604950d9af864f474534fa913c811f85b990fa027d63a96237f014bfecc4f8e6",
+    "bytes": 333571
+  },
+  {
+    "tier": "development",
+    "file": "aeromonas__Aeromonas_salmonicida.json",
+    "sha256": "67adabd66358a6bc97e038004ba2b153a36065ef2d26b7371e47cc5c35ee22b9",
+    "bytes": 156994
+  },
+  {
+    "tier": "development",
+    "file": "aeromonas__Aeromonas_veronii.json",
+    "sha256": "74dcf53879a82d355567d267ccabefaf67262671f1a58d9ee0ccfcddc31631bc",
+    "bytes": 261068
+  },
+  {
+    "tier": "development",
+    "file": "bacillus_cereus_group__Bacillus_anthracis.json",
+    "sha256": "9baae1fae53d98ceecf8f0004cfdb975aa9e5fe3c79550a74f31b9b130a2fc54",
+    "bytes": 219455
+  },
+  {
+    "tier": "development",
+    "file": "bacillus_cereus_group__Bacillus_cereus.json",
+    "sha256": "bf56a1b7a08f1b39cb565af6705c88909e4e6c5592ca9efcd9295ad75d66e17e",
+    "bytes": 247795
+  },
+  {
+    "tier": "development",
+    "file": "bacillus_cereus_group__Bacillus_mycoides.json",
+    "sha256": "0210ab884f1145da28424080e605fc2ce29965bbbe66dc3ecc48b3a764a58d53",
+    "bytes": 200101
+  },
+  {
+    "tier": "development",
+    "file": "bacillus_cereus_group__Bacillus_thuringiensis.json",
+    "sha256": "db5d9b77d8a3d09165fbc9db742ac9e32cae48f265806ac8dde2f156dbb4a082",
+    "bytes": 239181
+  },
+  {
+    "tier": "development",
+    "file": "bacillus_cereus_group__Bacillus_weihenstephanensis.json",
+    "sha256": "6023842d95befb948f80abf68d9c5a8d64bfa8879688f358b2aea4e1e396a167",
+    "bytes": 202201
+  },
+  {
+    "tier": "development",
+    "file": "bacteroides__Bacteroides_fragilis.json",
+    "sha256": "457ee129b2ced6271f18a1bb78f3bfce80047f02b51ecc0e88a0352371d06938",
+    "bytes": 283355
+  },
+  {
+    "tier": "development",
+    "file": "bacteroides__Bacteroides_ovatus.json",
+    "sha256": "bec90ed9479fb54d4f277ed3a143eef4852c2759c94ffea3cec1fcb60fe820ec",
+    "bytes": 216413
+  },
+  {
+    "tier": "development",
+    "file": "bacteroides__Bacteroides_thetaiotaomicron.json",
+    "sha256": "e8e6966bed3324f4d7dc23f1fd17d997959057657ac9d54b2affc74c3ab339e1",
+    "bytes": 210571
+  },
+  {
+    "tier": "development",
+    "file": "bacteroides__Bacteroides_uniformis.json",
+    "sha256": "875935d006621a0c0df2228822fa44daa5808c301748ef138b9ae3dfb0a8972b",
+    "bytes": 139282
+  },
+  {
+    "tier": "development",
+    "file": "bacteroides__Bacteroides_vulgatus.json",
+    "sha256": "c6645c2e4f814e218ad0ed794608b82d296ae8bcea93fde4f377134914ee8593",
+    "bytes": 252392
+  },
+  {
+    "tier": "development",
+    "file": "bifidobacterium_longum_subsp__Bifidobacterium_longum_subsp_infantis.json",
+    "sha256": "8310ae36c51ab09e4fc02d584b09416fcbbb8756f3175cd9ae31d72c0f2db3ab",
+    "bytes": 44035
+  },
+  {
+    "tier": "development",
+    "file": "bifidobacterium_longum_subsp__Bifidobacterium_longum_subsp_longum.json",
+    "sha256": "bfa17db479e65735255161731ed32e470a91848eefd6c4d8987ba1583c2a9681",
+    "bytes": 99313
+  },
+  {
+    "tier": "development",
+    "file": "bifidobacterium_longum_subsp__Bifidobacterium_longum_subsp_suis.json",
+    "sha256": "7ea79c3bd5503a787322945c574ac7eaf3174601d8c39a8282768db6efcd0feb",
+    "bytes": 24052
+  },
+  {
+    "tier": "development",
+    "file": "bifidobacterium_species__Bifidobacterium_adolescentis.json",
+    "sha256": "4e36fc88ca4d1a3d341fb0061cc83c8a906a6048325de4912e42f66e3cd4b082",
+    "bytes": 70732
+  },
+  {
+    "tier": "development",
+    "file": "bifidobacterium_species__Bifidobacterium_animalis.json",
+    "sha256": "4804ee1887a6d6ff82c87b01359ffdc33f58c0fc10c780d50d502fcf7aa49292",
+    "bytes": 70610
+  },
+  {
+    "tier": "development",
+    "file": "bifidobacterium_species__Bifidobacterium_bifidum.json",
+    "sha256": "c221421581cb1321d1efebe5dda8d1dcecaad5e9b8b3f44fdd047a4085a46ea8",
+    "bytes": 82637
+  },
+  {
+    "tier": "development",
+    "file": "bifidobacterium_species__Bifidobacterium_breve.json",
+    "sha256": "ed4ea2ecd73cb0bbd4532e30f5e7008e38e947f844b4556a2533d177de4f24f2",
+    "bytes": 23743
+  },
+  {
+    "tier": "development",
+    "file": "bifidobacterium_species__Bifidobacterium_longum.json",
+    "sha256": "fc9f7b6e090df1f973bd9c083ad49ce127ffed89c0f3b41b9e25a3041cf13276",
+    "bytes": 58568
+  },
+  {
+    "tier": "development",
+    "file": "bordetella__Bordetella_avium.json",
+    "sha256": "163117ac5ade5ee88efca73c5c92a2a1fdba333f13403032e8065f3c5f5e53dd",
+    "bytes": 22905
+  },
+  {
+    "tier": "development",
+    "file": "bordetella__Bordetella_bronchiseptica.json",
+    "sha256": "f733635a21d050ce8ea412e12f2e3be2c912191cebb2153066e94f8a37a48b66",
+    "bytes": 74752
+  },
+  {
+    "tier": "development",
+    "file": "bordetella__Bordetella_holmesii.json",
+    "sha256": "a3145fb5fd15b98726ec4438f1c9ed95f0ee069943aacb2c85e9c3a1c3d179d5",
+    "bytes": 23092
+  },
+  {
+    "tier": "development",
+    "file": "bordetella__Bordetella_parapertussis.json",
+    "sha256": "23bf7ac19e4a3b0ec4dfc79237c8a985de12769e629e583437fc2e3feeccb053",
+    "bytes": 7709
+  },
+  {
+    "tier": "development",
+    "file": "bordetella__Bordetella_pertussis.json",
+    "sha256": "b7d050eab5b580dd01a1777c7c0b660c3104b261a12f23f592dedb6d9a60d092",
+    "bytes": 11476
+  },
+  {
+    "tier": "development",
+    "file": "borrelia__Borrelia_afzelii.json",
+    "sha256": "7b7811d16d294e4faaac255b653693fb9ad3330f711ad18cbb6a1e1af0a42b61",
+    "bytes": 16831
+  },
+  {
+    "tier": "development",
+    "file": "borrelia__Borrelia_burgdorferi.json",
+    "sha256": "8b1f3be7504805718c8d4465a3a4172b64756204d9f9781e9a993dc7191046d8",
+    "bytes": 13236
+  },
+  {
+    "tier": "development",
+    "file": "borrelia__Borrelia_garinii.json",
+    "sha256": "b3435d0eb0ba37d145f74d0a5a98e00b0b6245110b772ee3fb10d18f14a9ad00",
+    "bytes": 22287
+  },
+  {
+    "tier": "development",
+    "file": "borrelia__Borrelia_hermsii.json",
+    "sha256": "c1cab37a818fc2b23f3a68aa3afd30d35e2f31d32b0e742297aef6dafcd36845",
+    "bytes": 7711
+  },
+  {
+    "tier": "development",
+    "file": "borrelia__Borrelia_miyamotoi.json",
+    "sha256": "fc6ff857d43e182ee2b1e3120f6d8519604ef55d1bffced3650453c86faf608e",
+    "bytes": 29024
+  },
+  {
+    "tier": "development",
+    "file": "burkholderia__Burkholderia_cenocepacia.json",
+    "sha256": "31107ecb72c53e9953943c47d86ecf3dc46c38655692e5f6ea1540ed61a2cd04",
+    "bytes": 273445
+  },
+  {
+    "tier": "development",
+    "file": "burkholderia__Burkholderia_cepacia.json",
+    "sha256": "a200ed77382a26b1fcfec9515d3da00b956196b290ee665507bc35dcf099bd2e",
+    "bytes": 278678
+  },
+  {
+    "tier": "development",
+    "file": "burkholderia__Burkholderia_multivorans.json",
+    "sha256": "f47d5f14fb519d4b3a2a72629dc4aea9e8b92d9e619d8e0ef00389003b23e437",
+    "bytes": 65840
+  },
+  {
+    "tier": "development",
+    "file": "burkholderia__Burkholderia_pseudomallei.json",
+    "sha256": "be5643bf14a235083e8a84fe397d65ad857b0a45aa86ef7d5fdb9ffa96559e19",
+    "bytes": 394034
+  },
+  {
+    "tier": "development",
+    "file": "burkholderia__Burkholderia_thailandensis.json",
+    "sha256": "1378c8e282d1b21318b226ee2596e2acf3829d5bcd59b9618b877fa9ea8694a8",
+    "bytes": 43378
+  },
+  {
+    "tier": "development",
+    "file": "campylobacter__Campylobacter_coli.json",
+    "sha256": "e4e16136b491dea38b22dc81ee127cf5e7e8f608a0ff2a3e86800b21a5dc170c",
+    "bytes": 190990
+  },
+  {
+    "tier": "development",
+    "file": "campylobacter__Campylobacter_fetus.json",
+    "sha256": "75ce41cde228c713403baafb747a05c5b975764873aef01112191cb5eae26af8",
+    "bytes": 124303
+  },
+  {
+    "tier": "development",
+    "file": "campylobacter__Campylobacter_jejuni.json",
+    "sha256": "d9e1cb4e3efea86c71dbe96120c7e02088c7a3b1d05e70740f70df918d86caa8",
+    "bytes": 145000
+  },
+  {
+    "tier": "development",
+    "file": "campylobacter__Campylobacter_lari.json",
+    "sha256": "76ce7dcb52fda05b61ff927e30f17ec44f3dc5da7912bd71ae87b7d6be00446b",
+    "bytes": 76436
+  },
+  {
+    "tier": "development",
+    "file": "campylobacter__Campylobacter_upsaliensis.json",
+    "sha256": "6d7c4f9ae92e3e4e946ec2ccd9d674ae2863c501b26df2e753afe53655e1e9f6",
+    "bytes": 30786
+  },
+  {
+    "tier": "development",
+    "file": "clostridium__Clostridioides_difficile.json",
+    "sha256": "e32de0bcdb5788aca38994dc123161f0eac140bb8cdb9a22ece6e1d72e5aeace",
+    "bytes": 153811
+  },
+  {
+    "tier": "development",
+    "file": "clostridium__Clostridium_butyricum.json",
+    "sha256": "7eed2c5fa3c86822c13be6a39156fac8ea64cc9692fb71a9548a435ffb825868",
+    "bytes": 283390
+  },
+  {
+    "tier": "development",
+    "file": "clostridium__Clostridium_perfringens.json",
+    "sha256": "9d270382cb9e3101897e5b47f4a6f2f11f9758a5af0ecdd4aff936c440dece44",
+    "bytes": 425580
+  },
+  {
+    "tier": "development",
+    "file": "clostridium__Clostridium_septicum.json",
+    "sha256": "8ddc3de3b6482289bf4b45bdbfed8a4e0ceaff780715c3b5ff116531d408ec28",
+    "bytes": 69949
+  },
+  {
+    "tier": "development",
+    "file": "clostridium__Clostridium_sporogenes.json",
+    "sha256": "997610178da959b722b9238beb90f86a803de5c7d19d0880ae0d4216a1b9ccd5",
+    "bytes": 165478
+  },
+  {
+    "tier": "development",
+    "file": "corynebacterium__Corynebacterium_amycolatum.json",
+    "sha256": "7c15ff42a0481a5e0016d71e81474d223d41c1c2a38455f19a5e46b7364d9d52",
+    "bytes": 95587
+  },
+  {
+    "tier": "development",
+    "file": "corynebacterium__Corynebacterium_diphtheriae.json",
+    "sha256": "80bb2eb2d3299dace70ad93aaf3fbdbe520c2483dc00c85af91087bbaa1ae5b1",
+    "bytes": 32870
+  },
+  {
+    "tier": "development",
+    "file": "corynebacterium__Corynebacterium_pseudotuberculosis.json",
+    "sha256": "236f067b7941fb04dc0af4a03e688a674ab8be798283d885cb46357cc8d4b56d",
+    "bytes": 106400
+  },
+  {
+    "tier": "development",
+    "file": "corynebacterium__Corynebacterium_striatum.json",
+    "sha256": "1e75883381c65ead689ac84f101e7f5ddfd5519329f148a62f8a0c16b63f3f36",
+    "bytes": 75762
+  },
+  {
+    "tier": "development",
+    "file": "corynebacterium__Corynebacterium_ulcerans.json",
+    "sha256": "6dad57957f4e47ca1f305d42859247999c1a6605e08600f4869923af1f0f8f33",
+    "bytes": 39427
+  },
+  {
+    "tier": "development",
+    "file": "enterobacter__Cronobacter_sakazakii.json",
+    "sha256": "b9c84494982535147db601458b41cb7b787cb990d55c6d634f3c8ec60c2d0ccd",
+    "bytes": 203985
+  },
+  {
+    "tier": "development",
+    "file": "enterobacter__Enterobacter_asburiae.json",
+    "sha256": "bb4f4707016d2cee990241b663c975f82ca9453861e678f71fa1eb6de903c3c4",
+    "bytes": 218811
+  },
+  {
+    "tier": "development",
+    "file": "enterobacter__Enterobacter_cloacae.json",
+    "sha256": "8a74292f1aa378df3da824168eed62fa547a1c7d78698436a1b6cf775d1054f2",
+    "bytes": 175186
+  },
+  {
+    "tier": "development",
+    "file": "enterobacter__Enterobacter_hormaechei.json",
+    "sha256": "eefdbf990b93ee457f03027fb24a104043911e15bf240b5b5193bd095452846c",
+    "bytes": 317588
+  },
+  {
+    "tier": "development",
+    "file": "enterobacter__Enterobacter_kobei.json",
+    "sha256": "fbc6e249de648c0b7ca09bfdddd330341e5a4e54252d1cbb7e74b9c544cd9992",
+    "bytes": 172557
+  },
+  {
+    "tier": "development",
+    "file": "enterococcus__Enterococcus_durans.json",
+    "sha256": "e7341673d597a4e3eadbeb8abdabba153081f1ec6ce70545c0329c1cc9bac530",
+    "bytes": 342824
+  },
+  {
+    "tier": "development",
+    "file": "enterococcus__Enterococcus_faecalis.json",
+    "sha256": "b62fef7665acfffb98e7ed440dca4a36c7a96935718e87e8f60193c1a625e876",
+    "bytes": 270300
+  },
+  {
+    "tier": "development",
+    "file": "enterococcus__Enterococcus_faecium.json",
+    "sha256": "f8c47377c4e9e8540ba7de6a0729ca408662edae71dff9891f4165050ccb3623",
+    "bytes": 186431
+  },
+  {
+    "tier": "development",
+    "file": "enterococcus__Enterococcus_gallinarum.json",
+    "sha256": "bee38612b4345ffda4a9518421e2f5bef91fa0533c3dea3295d13fd5c652bd70",
+    "bytes": 293534
+  },
+  {
+    "tier": "development",
+    "file": "enterococcus__Enterococcus_hirae.json",
+    "sha256": "d61d9ebe76a5e7ab9c9a8d3267c6225fd5fb2e989357e5419b7cd83cc0c6d341",
+    "bytes": 253911
+  },
+  {
+    "tier": "development",
+    "file": "escherichia_shigella__Escherichia_coli.json",
+    "sha256": "3de93c58e3daf1186d71f83e1197822be3ba2a8ba90abbaf26f17ea3d2a25fd6",
+    "bytes": 271555
+  },
+  {
+    "tier": "development",
+    "file": "escherichia_shigella__Shigella_boydii.json",
+    "sha256": "e0e92c5ba2bf2af335f5a788667ad1acfe1824bf61871b79b4ef67fe9239a2d2",
+    "bytes": 122004
+  },
+  {
+    "tier": "development",
+    "file": "escherichia_shigella__Shigella_dysenteriae.json",
+    "sha256": "97ac38736dff3ba10711001f9136adba25086b8b7f11ee77a60795950d0f36fb",
+    "bytes": 165009
+  },
+  {
+    "tier": "development",
+    "file": "escherichia_shigella__Shigella_flexneri.json",
+    "sha256": "7d63375fb3355d92af772ca3f576d61e0511e9fdcf2b920ce6cc6e2955a5aa1e",
+    "bytes": 304760
+  },
+  {
+    "tier": "development",
+    "file": "escherichia_shigella__Shigella_sonnei.json",
+    "sha256": "ed53e036ae7ed58f9b6c3c3fd26389e1769beb0e3a710f699ef051f4540701dd",
+    "bytes": 204890
+  },
+  {
+    "tier": "development",
+    "file": "haemophilus__Haemophilus_ducreyi.json",
+    "sha256": "7ae7fac4ca7c61f9c28ddec3b4f368f951d99f9411485a7e77971de572a8d5c4",
+    "bytes": 13807
+  },
+  {
+    "tier": "development",
+    "file": "haemophilus__Haemophilus_haemolyticus.json",
+    "sha256": "7068b563bf52063dc7c843ed05278b1ac6c9e21960664e9928f69766b70fd48b",
+    "bytes": 70297
+  },
+  {
+    "tier": "development",
+    "file": "haemophilus__Haemophilus_influenzae.json",
+    "sha256": "25894720fb110e40798d72c506b2907584a78fd6d385c67ea80bd69d820b08e7",
+    "bytes": 121011
+  },
+  {
+    "tier": "development",
+    "file": "haemophilus__Haemophilus_parahaemolyticus.json",
+    "sha256": "8b94d3d772e56343331955dbe174a43d0f9a1f5d2c2bf7f14ad0537e7920ec70",
+    "bytes": 17220
+  },
+  {
+    "tier": "development",
+    "file": "haemophilus__Haemophilus_parainfluenzae.json",
+    "sha256": "60136a2b8685046ae04f7598dedfc52fe7fb23462552583739075c042c263f1d",
+    "bytes": 35325
+  },
+  {
+    "tier": "development",
+    "file": "helicobacter__Helicobacter_bilis.json",
+    "sha256": "5b3de1d346a58cfddc06cd4e81ba4e6931ab678288de4392d850386ef6b03c0c",
+    "bytes": 23786
+  },
+  {
+    "tier": "development",
+    "file": "helicobacter__Helicobacter_cinaedi.json",
+    "sha256": "8d0e8b7b5cefe7d0f7a57771a64137df50d3703036db59dd3193416481d03ce3",
+    "bytes": 32279
+  },
+  {
+    "tier": "development",
+    "file": "helicobacter__Helicobacter_felis.json",
+    "sha256": "9d54d8063d10e981d042e1a6caccbf2fa8b08490dcdf71188751fb22c1bfd3e1",
+    "bytes": 20931
+  },
+  {
+    "tier": "development",
+    "file": "helicobacter__Helicobacter_hepaticus.json",
+    "sha256": "28e8bf8bbd4267a70dec5fc98bea451ac755a9d0f73ff000c0f370cc78fa4a68",
+    "bytes": 17317
+  },
+  {
+    "tier": "development",
+    "file": "helicobacter__Helicobacter_pylori.json",
+    "sha256": "bb2ae2f04633ec43e71b0301b445c86998122caf9a014ae24d8f803ca2febbea",
+    "bytes": 92818
+  },
+  {
+    "tier": "development",
+    "file": "klebsiella__Klebsiella_aerogenes.json",
+    "sha256": "5ba383d1526836835b7906c41896aae7b0cc7b12022f7b5f16175f2fe5884d7e",
+    "bytes": 196862
+  },
+  {
+    "tier": "development",
+    "file": "klebsiella__Klebsiella_oxytoca.json",
+    "sha256": "6e835a80fd0623f02a1760216f95846368323234481ede1b9d1550b5f58da1ba",
+    "bytes": 165095
+  },
+  {
+    "tier": "development",
+    "file": "klebsiella__Klebsiella_pneumoniae.json",
+    "sha256": "42bac145da1a29c5f0cd0cf97d2d1cc63407937f7e06ce8b7b4d3aafa0e646fe",
+    "bytes": 220102
+  },
+  {
+    "tier": "development",
+    "file": "klebsiella__Klebsiella_quasipneumoniae.json",
+    "sha256": "ae2b1a5d572c4d1cbb9cb9f8db92297e7fdb9168ca3e9526bbb9949b4bc765cc",
+    "bytes": 236633
+  },
+  {
+    "tier": "development",
+    "file": "klebsiella__Klebsiella_variicola.json",
+    "sha256": "dd8eafaaab7942ae4f31170997fe62538902315717204fe7bd5b758f89930c05",
+    "bytes": 233971
+  },
+  {
+    "tier": "development",
+    "file": "lactobacillus_vaginal__Lactobacillus_crispatus.json",
+    "sha256": "057386f33396d6686176bde0121fe9a7ef63fc164582e3cd91bfcd71e2dba5ff",
+    "bytes": 456073
+  },
+  {
+    "tier": "development",
+    "file": "lactobacillus_vaginal__Lactobacillus_gasseri.json",
+    "sha256": "96333fe7bf3164d62b4c3dd32cd9b7451ae64838b72a98450ad8c0475b8c3161",
+    "bytes": 388196
+  },
+  {
+    "tier": "development",
+    "file": "lactobacillus_vaginal__Lactobacillus_iners.json",
+    "sha256": "fbbf20af723cf9a75c57742edba61c8980e0ae2ae40dd98f4c34daffe621e3a6",
+    "bytes": 9879
+  },
+  {
+    "tier": "development",
+    "file": "lactobacillus_vaginal__Lactobacillus_jensenii.json",
+    "sha256": "710c6440bcd7c5cf0846d7934138669bf8ef64bb8858337dd6bd78cc56b888c2",
+    "bytes": 76147
+  },
+  {
+    "tier": "development",
+    "file": "lactobacillus_vaginal__Lactobacillus_johnsonii.json",
+    "sha256": "f0bd37d92d8752f98489ca7678a22002fc7f1d9a373e37ae72c9179e39d2d986",
+    "bytes": 568198
+  },
+  {
+    "tier": "development",
+    "file": "legionella__Legionella_bozemanae.json",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "bytes": 2
+  },
+  {
+    "tier": "development",
+    "file": "legionella__Legionella_dumoffii.json",
+    "sha256": "81d21f3af19e0f3f09ace6b9b64a889762ff281ae05d64df28252905ed927f29",
+    "bytes": 5637
+  },
+  {
+    "tier": "development",
+    "file": "legionella__Legionella_longbeachae.json",
+    "sha256": "ef35c8d00dd0f8ff20af95489dd4f7ec90b8a88aa3fe193cce007708669b5d0e",
+    "bytes": 5853
+  },
+  {
+    "tier": "development",
+    "file": "legionella__Legionella_micdadei.json",
+    "sha256": "36369086450bbf0f3f6b91f581d7dc4ce141803ac2a4f31b56c97db9ccfb9165",
+    "bytes": 5713
+  },
+  {
+    "tier": "development",
+    "file": "legionella__Legionella_pneumophila.json",
+    "sha256": "d8838bbaaaaa7c7adfe3ac0df518151a81ee2a27894eaf031ea84f09d185a020",
+    "bytes": 108524
+  },
+  {
+    "tier": "development",
+    "file": "leptospira__Leptospira_biflexa.json",
+    "sha256": "53e5c2ba03b3ba6f6606e882ea121c5509acbb41d0d642e93d4c4f7437060114",
+    "bytes": 22373
+  },
+  {
+    "tier": "development",
+    "file": "leptospira__Leptospira_borgpetersenii.json",
+    "sha256": "069370cc52f796f89ead73d9d9a52f772bf805ba491e2becfc828b56b7c87e1f",
+    "bytes": 31330
+  },
+  {
+    "tier": "development",
+    "file": "leptospira__Leptospira_interrogans.json",
+    "sha256": "53360a70361885af4c8c7256eee7887427aad58cacd6456fb5e5b72d0dc8f03d",
+    "bytes": 7899
+  },
+  {
+    "tier": "development",
+    "file": "leptospira__Leptospira_kirschneri.json",
+    "sha256": "e6b024556cc792d81468f4c46ba35abe22981dfb633295c5b30604f6cae7f894",
+    "bytes": 32876
+  },
+  {
+    "tier": "development",
+    "file": "leptospira__Leptospira_santarosai.json",
+    "sha256": "0365ca2760bf8c8c81cb6c6d555dcb179d2b611b220dd0052eb688dc9f369cd0",
+    "bytes": 11641
+  },
+  {
+    "tier": "development",
+    "file": "listeria__Listeria_innocua.json",
+    "sha256": "9b2d85bb315eff3b3df4f39ad5c50661017b03bfe77b35a778385349d8e81084",
+    "bytes": 181918
+  },
+  {
+    "tier": "development",
+    "file": "listeria__Listeria_ivanovii.json",
+    "sha256": "314b0df6676c0c78c6eee0ad3b07599ed8bb20d9de31453c487c181607d661bd",
+    "bytes": 20832
+  },
+  {
+    "tier": "development",
+    "file": "listeria__Listeria_monocytogenes.json",
+    "sha256": "0cf86d89a3b25fd528d49d4358a7d99bdf67340ee5e7e9e288388623fbb34f19",
+    "bytes": 144091
+  },
+  {
+    "tier": "development",
+    "file": "listeria__Listeria_seeligeri.json",
+    "sha256": "7d86c8777ddc1869954a4952ec44464318c88fffd762a2af840248b24ac729cf",
+    "bytes": 26230
+  },
+  {
+    "tier": "development",
+    "file": "listeria__Listeria_welshimeri.json",
+    "sha256": "9d9203868962cadb0b1687a8033151758ce08faea2fd040bb6a116b9746a6d01",
+    "bytes": 36505
+  },
+  {
+    "tier": "development",
+    "file": "mycobacterium__Mycobacterium_abscessus.json",
+    "sha256": "0595d800d542b2ce28d6b74d32102eaebe72465735e7581ef798132d75687aa8",
+    "bytes": 308744
+  },
+  {
+    "tier": "development",
+    "file": "mycobacterium__Mycobacterium_avium.json",
+    "sha256": "7e9e2fd981a17399cffe4296ecbd396a212ed328931ebd03bd9005d1bc07465f",
+    "bytes": 128486
+  },
+  {
+    "tier": "development",
+    "file": "mycobacterium__Mycobacterium_intracellulare.json",
+    "sha256": "52822ae9d145fbb50ff4a34a5d99845a1dd403509de6854ae3d6d1a3b600317d",
+    "bytes": 490928
+  },
+  {
+    "tier": "development",
+    "file": "mycobacterium__Mycobacterium_kansasii.json",
+    "sha256": "1ef809298d915697f5a7849f0378f8c0ee2a7a08735b5f2108670b8618129f0f",
+    "bytes": 139375
+  },
+  {
+    "tier": "development",
+    "file": "mycobacterium__Mycobacterium_tuberculosis.json",
+    "sha256": "98d24a6027f911c80348ca96cf56d5dc636df5e17757c47e768d160fb17cc5eb",
+    "bytes": 200560
+  },
+  {
+    "tier": "development",
+    "file": "neisseria__Neisseria_gonorrhoeae.json",
+    "sha256": "9651fac13b1f5d0328dc82dc37c1ed1721d535809dd8d34a699b77f2c182064c",
+    "bytes": 65257
+  },
+  {
+    "tier": "development",
+    "file": "neisseria__Neisseria_lactamica.json",
+    "sha256": "813e916c01a5e27ddd21f1ea23802a8f5a427cac107c05b8428803bb8df1edc3",
+    "bytes": 7802
+  },
+  {
+    "tier": "development",
+    "file": "neisseria__Neisseria_meningitidis.json",
+    "sha256": "e8c04c32cf54faac417135646a96537adc25436e29e13e562db97f39b7430d9d",
+    "bytes": 451230
+  },
+  {
+    "tier": "development",
+    "file": "neisseria__Neisseria_mucosa.json",
+    "sha256": "bad2d9fcad35c4d3398386f5d45f802185de09ce62bae9677c029a2cec8679c8",
+    "bytes": 81364
+  },
+  {
+    "tier": "development",
+    "file": "neisseria__Neisseria_sicca.json",
+    "sha256": "09df878282e94b4a39b0fe68614da21d89ba9f76a4894dd2de758742ff4fec92",
+    "bytes": 22867
+  },
+  {
+    "tier": "development",
+    "file": "prevotella__Prevotella_bivia.json",
+    "sha256": "3c3a8ad0ec7ee8569b194c2e398f1bc822d9188f59af3ccb51eef803807f5336",
+    "bytes": 28462
+  },
+  {
+    "tier": "development",
+    "file": "prevotella__Prevotella_denticola.json",
+    "sha256": "2e7e1fb3c5434817e04d523bbfc6772116f3173ece12238ae90ed3b633b6fd8b",
+    "bytes": 34716
+  },
+  {
+    "tier": "development",
+    "file": "prevotella__Prevotella_intermedia.json",
+    "sha256": "bc30697f480d26f6b119d43d4a722884ec926f2914bbe07a891ef7613ea61dc2",
+    "bytes": 163978
+  },
+  {
+    "tier": "development",
+    "file": "prevotella__Prevotella_melaninogenica.json",
+    "sha256": "544aa88cf1ff08ba429275228ac7d205b0a028dc2436ed64319ebe84ce25b8d1",
+    "bytes": 71882
+  },
+  {
+    "tier": "development",
+    "file": "prevotella__Prevotella_nigrescens.json",
+    "sha256": "ccd65c95bce96a9f68651b089ca7e0a700d5944021cb66f29a0baafbda610382",
+    "bytes": 130324
+  },
+  {
+    "tier": "development",
+    "file": "pseudomonas__Pseudomonas_aeruginosa.json",
+    "sha256": "4c916840ab4da212960cc7afe6c25c5c63d5393abe6eb6e26a587ba77a84846e",
+    "bytes": 130723
+  },
+  {
+    "tier": "development",
+    "file": "pseudomonas__Pseudomonas_fluorescens.json",
+    "sha256": "7c5b7594f74d0954a046df9a61acd12808de8a36adb7bdb3ea275b9dcc47ca5b",
+    "bytes": 186038
+  },
+  {
+    "tier": "development",
+    "file": "pseudomonas__Pseudomonas_putida.json",
+    "sha256": "6ec64ab861722b890fb6a5dac5ca3c86c0e5e939cfe2d97f425fab4470d37f0b",
+    "bytes": 211281
+  },
+  {
+    "tier": "development",
+    "file": "pseudomonas__Pseudomonas_stutzeri.json",
+    "sha256": "80818231dee561cc60048d643455fb01b6d20ec5398b545cfa015eb51e3914a9",
+    "bytes": 215907
+  },
+  {
+    "tier": "development",
+    "file": "pseudomonas__Pseudomonas_syringae.json",
+    "sha256": "9d41305d316fa539f4cc4353d87526d74be26ab75491e9d9ec2aedbe3c3f8260",
+    "bytes": 199928
+  },
+  {
+    "tier": "development",
+    "file": "salmonella_citrobacter__Citrobacter_braakii.json",
+    "sha256": "8b6144b45c6588b0fee313a7ceec4e3d1fd3b064d56d55f871a311f9ed2a2ba7",
+    "bytes": 396411
+  },
+  {
+    "tier": "development",
+    "file": "salmonella_citrobacter__Citrobacter_freundii.json",
+    "sha256": "2a41f720afcbc3f62ac1a7d2bbdc787093420eea7fde1d9daf7a48540e31b2da",
+    "bytes": 196126
+  },
+  {
+    "tier": "development",
+    "file": "salmonella_citrobacter__Citrobacter_koseri.json",
+    "sha256": "622891646d6a47a4ec8537b11a03a96aa70c7eddb018f2d25f23c69d7da767aa",
+    "bytes": 173419
+  },
+  {
+    "tier": "development",
+    "file": "salmonella_citrobacter__Salmonella_enterica.json",
+    "sha256": "418987da3efcaa574fb7402411f97ec891373de675b4f5b516cee1e8acac8864",
+    "bytes": 142250
+  },
+  {
+    "tier": "development",
+    "file": "staphylococcus__Staphylococcus_aureus.json",
+    "sha256": "06cacacbbd023c256c1faeb6c310914292d6b10cb9fffd71d238b218360558bd",
+    "bytes": 118042
+  },
+  {
+    "tier": "development",
+    "file": "staphylococcus__Staphylococcus_capitis.json",
+    "sha256": "12972d3915f2c990fa3430a303ecbe4ec99daee58d786fd37bc227b678058008",
+    "bytes": 520536
+  },
+  {
+    "tier": "development",
+    "file": "staphylococcus__Staphylococcus_epidermidis.json",
+    "sha256": "b27eb102b9ba5867fe96ed1c0c5777b95a2dca2962b22acb31b7b0ce9cacc03a",
+    "bytes": 227347
+  },
+  {
+    "tier": "development",
+    "file": "staphylococcus__Staphylococcus_haemolyticus.json",
+    "sha256": "f392b2a86d74aa3f76eac949ad86a1b3f7744b4e1ade4378f0454f2765cf03c3",
+    "bytes": 156314
+  },
+  {
+    "tier": "development",
+    "file": "staphylococcus__Staphylococcus_hominis.json",
+    "sha256": "05928891cc43782909f60e8db36803bd0e8a5a3e6654c8c267e1974598fb8474",
+    "bytes": 159192
+  },
+  {
+    "tier": "development",
+    "file": "staphylococcus__Staphylococcus_lugdunensis.json",
+    "sha256": "cfc872ba090205f67bbdddf15b5bbfe93155960285fa536b0cd7806d5a446cbe",
+    "bytes": 87285
+  },
+  {
+    "tier": "development",
+    "file": "staphylococcus__Staphylococcus_saprophyticus.json",
+    "sha256": "5aa89c611fd086b8ea32edf9631398bb1c076a8429bc4ea71d1ba5518fbb8d54",
+    "bytes": 273383
+  },
+  {
+    "tier": "development",
+    "file": "streptococcus_mitis_group__Streptococcus_mitis.json",
+    "sha256": "013df21a340408d61b5c33ce27bdcab7c258579ff87ec4326fd4f8ea78f664a3",
+    "bytes": 311010
+  },
+  {
+    "tier": "development",
+    "file": "streptococcus_mitis_group__Streptococcus_oralis.json",
+    "sha256": "ef3e84cfdaef915909ab7525483ef88fa604a9c80b4705d061060867b8926c0b",
+    "bytes": 218771
+  },
+  {
+    "tier": "development",
+    "file": "streptococcus_mitis_group__Streptococcus_pneumoniae.json",
+    "sha256": "0c202c01597f5e7480f93dfa7952c1522ffd521cef15d67df6228850ce9bc718",
+    "bytes": 377281
+  },
+  {
+    "tier": "development",
+    "file": "streptococcus_mitis_group__Streptococcus_pseudopneumoniae.json",
+    "sha256": "3298f8bfb1ca8800f36e35eb87ac032fe86babf74ce531049dced7ef37627693",
+    "bytes": 71423
+  },
+  {
+    "tier": "development",
+    "file": "streptococcus_mitis_group__Streptococcus_sanguinis.json",
+    "sha256": "3c102ba1b41401b7f01e8cab831afbd91b8046eaa5e930a5a23ab9c96e6aa0d5",
+    "bytes": 292032
+  },
+  {
+    "tier": "development",
+    "file": "vibrio__Vibrio_alginolyticus.json",
+    "sha256": "36ae7aef6cfcf70104f12f437a7dbb07f044e08cf4d39ca5a3189e8eb2d3a425",
+    "bytes": 287682
+  },
+  {
+    "tier": "development",
+    "file": "vibrio__Vibrio_cholerae.json",
+    "sha256": "7b552ec997eefa8a88dfb098ff1e6b3dc0a9b30c6fcf74ef47df74616f00da4b",
+    "bytes": 307705
+  },
+  {
+    "tier": "development",
+    "file": "vibrio__Vibrio_mimicus.json",
+    "sha256": "285db75335c9a1689afdd4b45611c6ca86a20ac4918df5007b85dccb01e3e5db",
+    "bytes": 33694
+  },
+  {
+    "tier": "development",
+    "file": "vibrio__Vibrio_parahaemolyticus.json",
+    "sha256": "bb93c563378f19d57abd6a0a145d1958ad635aa42ee44ec70c961a8a54aa9187",
+    "bytes": 296806
+  },
+  {
+    "tier": "development",
+    "file": "vibrio__Vibrio_vulnificus.json",
+    "sha256": "25324648d73caf380f4d38626e6a9bd27f047dd59b1237e7b3340fb2cfc1be30",
+    "bytes": 234926
+  },
+  {
+    "tier": "development",
+    "file": "yersinia__Yersinia_enterocolitica.json",
+    "sha256": "e2c39bd66db98fb3c45af593180fadcf8c089ed93ffd0a02e9eceb9346f8c937",
+    "bytes": 212239
+  },
+  {
+    "tier": "development",
+    "file": "yersinia__Yersinia_frederiksenii.json",
+    "sha256": "c99004a284a6e64e25679d5b86393cf5b80545b14ffefa7acb7d09025f791fba",
+    "bytes": 46230
+  },
+  {
+    "tier": "development",
+    "file": "yersinia__Yersinia_intermedia.json",
+    "sha256": "580bc04f3add0829f3243b943081628f863a1cc31d86645b67e4e9b32f2a6bab",
+    "bytes": 39822
+  },
+  {
+    "tier": "development",
+    "file": "yersinia__Yersinia_pestis.json",
+    "sha256": "b380f3fd14b9a8319332cb0bc02c1f498419f5d718f7a0c01a1308e9799192e7",
+    "bytes": 11212
+  },
+  {
+    "tier": "development",
+    "file": "yersinia__Yersinia_pseudotuberculosis.json",
+    "sha256": "15c6c9e27af148a64d38feffad821fee28772e833fb605ac5f3a22f8376b6e05",
+    "bytes": 57666
+  },
+  {
+    "tier": "locked_test",
+    "file": "acetobacteraceae__Acetobacter_aceti.json",
+    "sha256": "4f226b79ec1e58f3e613776eb3e934807fed30e7ff11801387e97a9f163bfeee",
+    "bytes": 59171
+  },
+  {
+    "tier": "locked_test",
+    "file": "acetobacteraceae__Acetobacter_pasteurianus.json",
+    "sha256": "12c1f7760673c40a88c3887aeff77bca6301b91b314b66e6b74e53057f0c19b0",
+    "bytes": 213847
+  },
+  {
+    "tier": "locked_test",
+    "file": "acetobacteraceae__Gluconobacter_oxydans.json",
+    "sha256": "6097a1d324f15f93e8cc2b75968ada1c25ca7f3a341c95356c081385f648e65d",
+    "bytes": 104866
+  },
+  {
+    "tier": "locked_test",
+    "file": "acetobacteraceae__Komagataeibacter_xylinus.json",
+    "sha256": "42d7f0861d6bc960c75a470efd9af447559d7a4daec2133f12d9f0c933e7c2ea",
+    "bytes": 79803
+  },
+  {
+    "tier": "locked_test",
+    "file": "actinomyces__Actinomyces_israelii.json",
+    "sha256": "fca3c5101610425969bbdb3170d5f61432bf1a6356b446da4027db0372d49dfc",
+    "bytes": 15550
+  },
+  {
+    "tier": "locked_test",
+    "file": "actinomyces__Actinomyces_naeslundii.json",
+    "sha256": "7854415ae935f5796f8e45e01ec7941cd76db11e60f1dedba82b495cd6963bfb",
+    "bytes": 101151
+  },
+  {
+    "tier": "locked_test",
+    "file": "actinomyces__Actinomyces_odontolyticus.json",
+    "sha256": "3c4e6478274e60ed8c6f68a13c98b6effe39d19fd4b933744e76cdcc2ee03186",
+    "bytes": 126426
+  },
+  {
+    "tier": "locked_test",
+    "file": "actinomyces__Actinomyces_viscosus.json",
+    "sha256": "6acd436800c3f9d3d19aa1eec6fe88336f86c4aeacf0d3baa27e10ea90a070e6",
+    "bytes": 23068
+  },
+  {
+    "tier": "locked_test",
+    "file": "bartonella__Bartonella_bacilliformis.json",
+    "sha256": "c0a1a81685218a14581bd8c523a1c8c88fb7f390117630a8dada1a29085dfbca",
+    "bytes": 9679
+  },
+  {
+    "tier": "locked_test",
+    "file": "bartonella__Bartonella_clarridgeiae.json",
+    "sha256": "b6e9ce9f8dbce6c5c283362244e93a8aa8bb6c6eda0bdb2c770c3a7155421e01",
+    "bytes": 10212
+  },
+  {
+    "tier": "locked_test",
+    "file": "bartonella__Bartonella_henselae.json",
+    "sha256": "71e9062ab85f5977238785eed2071a5906476721e9082a248a5a986b5ae4f40f",
+    "bytes": 34080
+  },
+  {
+    "tier": "locked_test",
+    "file": "bartonella__Bartonella_quintana.json",
+    "sha256": "daa7ab9dee694894773132917a43f4f8364eb35526929c47954bfb2a3b19629d",
+    "bytes": 15133
+  },
+  {
+    "tier": "locked_test",
+    "file": "brucella_ochrobactrum__Brucella_abortus.json",
+    "sha256": "c600a9ac9851aca525ea5ee51509753a0a8ec6b0b8430f3b2720eef271ca9810",
+    "bytes": 81088
+  },
+  {
+    "tier": "locked_test",
+    "file": "brucella_ochrobactrum__Brucella_canis.json",
+    "sha256": "fbe827b0759905108eb9940157f5150444f1b4ecd05d42e787c5ffa69f48fc60",
+    "bytes": 57997
+  },
+  {
+    "tier": "locked_test",
+    "file": "brucella_ochrobactrum__Brucella_melitensis.json",
+    "sha256": "93ae73eba4e85e7aeffd755989f3a81369277a53e1445d6de81e3ec5432c3e60",
+    "bytes": 217819
+  },
+  {
+    "tier": "locked_test",
+    "file": "brucella_ochrobactrum__Brucella_suis.json",
+    "sha256": "b3dddaf64341864f9330d281a9a973b98199babf52a4002d8cc2a97a85125a9c",
+    "bytes": 32014
+  },
+  {
+    "tier": "locked_test",
+    "file": "brucella_ochrobactrum__Ochrobactrum_anthropi.json",
+    "sha256": "99827e7c1e1b8a9c638c5eff98b8c852fa0bf177c3ac451f1d85f67a369688fe",
+    "bytes": 197439
+  },
+  {
+    "tier": "locked_test",
+    "file": "comamonadaceae__Acidovorax_avenae.json",
+    "sha256": "ac5fd6050e31a8dbd4ba8c921ace280f8848773ffb50c1431c97ee8769953a1c",
+    "bytes": 152840
+  },
+  {
+    "tier": "locked_test",
+    "file": "comamonadaceae__Comamonas_testosteroni.json",
+    "sha256": "64f99488eee84c44039d8e4c750274735c6901c1d7b7e242f9f4794eeb9a2fb4",
+    "bytes": 367691
+  },
+  {
+    "tier": "locked_test",
+    "file": "comamonadaceae__Delftia_acidovorans.json",
+    "sha256": "f154ae23f4a647494f185852dde3e3cc6a18d6f419a5113ad9c04ba419149ea0",
+    "bytes": 231959
+  },
+  {
+    "tier": "locked_test",
+    "file": "comamonadaceae__Variovorax_paradoxus.json",
+    "sha256": "43f96ebe643981c3d7b4d230415d1f86f2641934133032101de70f75f67abb3e",
+    "bytes": 251727
+  },
+  {
+    "tier": "locked_test",
+    "file": "cutibacterium__Cutibacterium_acnes.json",
+    "sha256": "8e472320c254a37fb651a35d9a5a8cce6cf888d8c1f8b4bc4c7668b85a0d2fa3",
+    "bytes": 285824
+  },
+  {
+    "tier": "locked_test",
+    "file": "cutibacterium__Cutibacterium_avidum.json",
+    "sha256": "d582046b2ab296c693a0fcb4bd8bc80949e7bd0f05b7fc6af9c4c9d3fd9d362c",
+    "bytes": 50911
+  },
+  {
+    "tier": "locked_test",
+    "file": "cutibacterium__Cutibacterium_granulosum.json",
+    "sha256": "60a52bfedbf6f0f7163b41de234fca44d623de1b0f142f1965fc11426d0ebb88",
+    "bytes": 21267
+  },
+  {
+    "tier": "locked_test",
+    "file": "cutibacterium__Propionibacterium_freudenreichii.json",
+    "sha256": "4c1ac28b042ee6fd4f8e399224c57c48cb6d2f4a9a399830a99c42b83d97fe7f",
+    "bytes": 55738
+  },
+  {
+    "tier": "locked_test",
+    "file": "flavobacteriaceae__Chryseobacterium_gleum.json",
+    "sha256": "b7c7ded0ed5e52ec7a58f9250f4ba421dd21ad81a296a8d463a7851e3afded2b",
+    "bytes": 61100
+  },
+  {
+    "tier": "locked_test",
+    "file": "flavobacteriaceae__Chryseobacterium_indologenes.json",
+    "sha256": "b84d9367c87d9c3ee5bf136e545c63a951a3d7b2553e9554c3fcbf9a958dc459",
+    "bytes": 257012
+  },
+  {
+    "tier": "locked_test",
+    "file": "flavobacteriaceae__Elizabethkingia_meningoseptica.json",
+    "sha256": "f54037f648f0824bc0d4e827234c19e5491e3dbf97c585c07a61af0a0bc89141",
+    "bytes": 257250
+  },
+  {
+    "tier": "locked_test",
+    "file": "flavobacteriaceae__Flavobacterium_psychrophilum.json",
+    "sha256": "90f2a4cc354cf5b563ceae6c4b07d79527f124ae8eba00ed24fc132472f98ba8",
+    "bytes": 156729
+  },
+  {
+    "tier": "locked_test",
+    "file": "francisella__Francisella_noatunensis.json",
+    "sha256": "c7797e01a08f4b57cc17c9e7f2c0e4f3ed29a04097fb6adcd3d916b01e807399",
+    "bytes": 19574
+  },
+  {
+    "tier": "locked_test",
+    "file": "francisella__Francisella_novicida.json",
+    "sha256": "0fced772f1ff655923f154693b1d568d412dce67659bd5409828e2ed3aa9d727",
+    "bytes": 13778
+  },
+  {
+    "tier": "locked_test",
+    "file": "francisella__Francisella_philomiragia.json",
+    "sha256": "bbcc50f844d1f111f2d60c08070e75b6751492cf5699533ceab2f57940132aad",
+    "bytes": 36935
+  },
+  {
+    "tier": "locked_test",
+    "file": "francisella__Francisella_tularensis.json",
+    "sha256": "097e931de789a0c5a467029ecae73600b4c45819ad9e5c5852b8269c6d1ca905",
+    "bytes": 53003
+  },
+  {
+    "tier": "locked_test",
+    "file": "fusobacterium__Fusobacterium_mortiferum.json",
+    "sha256": "ad85e486dad110f3e3f0093034334b2f6157ab0db89732dbbf9b54e0826c3668",
+    "bytes": 9783
+  },
+  {
+    "tier": "locked_test",
+    "file": "fusobacterium__Fusobacterium_necrophorum.json",
+    "sha256": "276a82770dfeb0475d689f9a4e798c48188925abf279277822b5fa120cc9f965",
+    "bytes": 37324
+  },
+  {
+    "tier": "locked_test",
+    "file": "fusobacterium__Fusobacterium_nucleatum.json",
+    "sha256": "5c4d88ac8a251156e739a5835cc7f25661a2543d30bc12385c1bb80b84c1ebac",
+    "bytes": 242436
+  },
+  {
+    "tier": "locked_test",
+    "file": "fusobacterium__Fusobacterium_varium.json",
+    "sha256": "63b2ac92330be105d6817e98dbc7250cc699532fd8a6386a9689e383129ebb9f",
+    "bytes": 30293
+  },
+  {
+    "tier": "locked_test",
+    "file": "granulicatella__Abiotrophia_defectiva.json",
+    "sha256": "75b04753c726ccb0adc0cde6bcfe3ed559b29c24832d33c5e8ffa352c8e05ae6",
+    "bytes": 21528
+  },
+  {
+    "tier": "locked_test",
+    "file": "granulicatella__Carnobacterium_maltaromaticum.json",
+    "sha256": "94f4d6d80efaaab0d1a9b5472a7de7f8c25cf34821d6709ae9f26bbd6f4ab400",
+    "bytes": 253417
+  },
+  {
+    "tier": "locked_test",
+    "file": "granulicatella__Granulicatella_adiacens.json",
+    "sha256": "887e77f1ff677334b095282a820ccbed199edd063de733952c33bd6b9edc9d09",
+    "bytes": 55923
+  },
+  {
+    "tier": "locked_test",
+    "file": "granulicatella__Granulicatella_elegans.json",
+    "sha256": "abe342daf5ba8ca492daa5603d927c65656d43d5f2118c4b7542fe075d300a22",
+    "bytes": 7938
+  },
+  {
+    "tier": "locked_test",
+    "file": "leuconostoc__Leuconostoc_citreum.json",
+    "sha256": "860e52a3682021887c54731442d3b12c5b495e67bac171d67bc246a9d2504afd",
+    "bytes": 311292
+  },
+  {
+    "tier": "locked_test",
+    "file": "leuconostoc__Leuconostoc_lactis.json",
+    "sha256": "ed80f1673b2a64913c03909a44b7070633269b672fd490a3b9f2d66944189f77",
+    "bytes": 319862
+  },
+  {
+    "tier": "locked_test",
+    "file": "leuconostoc__Leuconostoc_mesenteroides.json",
+    "sha256": "4a2333026e97275ec419c45412f84b461f63087474c911003f496d6f13c3d3bb",
+    "bytes": 206219
+  },
+  {
+    "tier": "locked_test",
+    "file": "leuconostoc__Weissella_confusa.json",
+    "sha256": "1fea09ddf5c167f992b4d673a0c0121a82d4321cc5bee90e569d38745d9fd34b",
+    "bytes": 422708
+  },
+  {
+    "tier": "locked_test",
+    "file": "methylobacterium__Methylobacterium_extorquens.json",
+    "sha256": "6c03bea7b18d91ebd43c24be47381e4c8e46bc30382a005643119a32426ddeaf",
+    "bytes": 109640
+  },
+  {
+    "tier": "locked_test",
+    "file": "methylobacterium__Methylobacterium_mesophilicum.json",
+    "sha256": "941e93c703545da228d072a710b95f5e65b1575df1f0c3d482bba10ae3aa2f1d",
+    "bytes": 34750
+  },
+  {
+    "tier": "locked_test",
+    "file": "methylobacterium__Methylobacterium_populi.json",
+    "sha256": "ac2b38feeed4e79a330a8f2c78a2fffcf44c484041cb556dc094b449ea53ebd6",
+    "bytes": 175461
+  },
+  {
+    "tier": "locked_test",
+    "file": "methylobacterium__Methylobacterium_radiotolerans.json",
+    "sha256": "a9e9b9b6aa48be6bef0bddbe344fc3e7a0bf80f64dcc01c38de7e265d92379de",
+    "bytes": 309910
+  },
+  {
+    "tier": "locked_test",
+    "file": "nocardia__Nocardia_asteroides.json",
+    "sha256": "2918b3a72771ccd0d62ff4c761fa601bfb23b87054655b7785f30171848f8bfc",
+    "bytes": 130382
+  },
+  {
+    "tier": "locked_test",
+    "file": "nocardia__Nocardia_brasiliensis.json",
+    "sha256": "7e840cf2bbeb64c1eed87f186d00b6b0607a8d1fd50ce9399354289640ce69b6",
+    "bytes": 159139
+  },
+  {
+    "tier": "locked_test",
+    "file": "nocardia__Nocardia_cyriacigeorgica.json",
+    "sha256": "1f9eb25392d5fe73f46c3ad1de12200b82cfa7be4e9dcc4ea75331b426f20fed",
+    "bytes": 204614
+  },
+  {
+    "tier": "locked_test",
+    "file": "nocardia__Nocardia_farcinica.json",
+    "sha256": "db4610d9a84e717eaa7151932735087f6e6ca500462472075746c72fc7d04608",
+    "bytes": 203384
+  },
+  {
+    "tier": "locked_test",
+    "file": "nocardia__Nocardia_nova.json",
+    "sha256": "00ffdb7dc4ee1306c6be5b939b37bb1d356959bdb1281c9530f1f4b0bfa9e6e3",
+    "bytes": 109100
+  },
+  {
+    "tier": "locked_test",
+    "file": "paenibacillus__Brevibacillus_brevis.json",
+    "sha256": "c7156daf43475eedd3520d928b8da01517af35b2f3f9ff678fbf265caeb6d1d4",
+    "bytes": 246344
+  },
+  {
+    "tier": "locked_test",
+    "file": "paenibacillus__Paenibacillus_alvei.json",
+    "sha256": "11a7c352f3c6bac8d4de4c2a19a9e9100f53ad40922d4fa11d122f53e10a78ea",
+    "bytes": 212267
+  },
+  {
+    "tier": "locked_test",
+    "file": "paenibacillus__Paenibacillus_larvae.json",
+    "sha256": "98b2317c12dbc642a2a957b1b91b4529dc6d8b8d734f7ed74b614c518a000e76",
+    "bytes": 307367
+  },
+  {
+    "tier": "locked_test",
+    "file": "paenibacillus__Paenibacillus_polymyxa.json",
+    "sha256": "c850abd715239b33ceb40e6b801061b66a1aa2974b08f2fcdbb83fef2371ae71",
+    "bytes": 240439
+  },
+  {
+    "tier": "locked_test",
+    "file": "porphyromonas__Porphyromonas_asaccharolytica.json",
+    "sha256": "05b9d0a5b978a9ab7255877fcb008f168b48f38e8e979b98eed864d5293ecb4c",
+    "bytes": 33293
+  },
+  {
+    "tier": "locked_test",
+    "file": "porphyromonas__Porphyromonas_endodontalis.json",
+    "sha256": "d41acfbc7f9cbd1b177accd84fc94955eed6d9ab39f21e21c48ab6c9440be3f8",
+    "bytes": 9683
+  },
+  {
+    "tier": "locked_test",
+    "file": "porphyromonas__Porphyromonas_gingivalis.json",
+    "sha256": "5d93f9a0b1c95a9755d320ab3b5db773c8834885d8df3a4643842aacaba0725d",
+    "bytes": 63119
+  },
+  {
+    "tier": "locked_test",
+    "file": "porphyromonas__Porphyromonas_somerae.json",
+    "sha256": "f7a937ffa6b2112d2fb44af732af8fa63dc4e1769495a8f5f91d30733eea3339",
+    "bytes": 15584
+  },
+  {
+    "tier": "locked_test",
+    "file": "proteus_morganellaceae__Morganella_morganii.json",
+    "sha256": "d3fcb0beef9eb87756f5ef8306898877d5d2e3f4612b35aefc1c5650ffadccc1",
+    "bytes": 259007
+  },
+  {
+    "tier": "locked_test",
+    "file": "proteus_morganellaceae__Proteus_mirabilis.json",
+    "sha256": "b21c496115349f44ca37391a78f4e349c2dcfc68b05f08ca2f2fbee9579d8346",
+    "bytes": 346669
+  },
+  {
+    "tier": "locked_test",
+    "file": "proteus_morganellaceae__Proteus_vulgaris.json",
+    "sha256": "1ce119076ffe3d1a23a5976249e06b14e19914a1a9be08258ec61c3d042b1c09",
+    "bytes": 302284
+  },
+  {
+    "tier": "locked_test",
+    "file": "proteus_morganellaceae__Providencia_rettgeri.json",
+    "sha256": "d70e86e44602082de6869bac623b8a8a60e4d7dd6f3eb34b691b7245518b7646",
+    "bytes": 300829
+  },
+  {
+    "tier": "locked_test",
+    "file": "proteus_morganellaceae__Providencia_stuartii.json",
+    "sha256": "cddb04e9cabec48377ad5c43efef066d3b9344a40e03a772872ca3a137bdeb23",
+    "bytes": 115621
+  },
+  {
+    "tier": "locked_test",
+    "file": "rhizobium_agrobacterium__Agrobacterium_tumefaciens.json",
+    "sha256": "279d902f56fc8eed4c37d38833be73b7f8a02d1027c3b6c0adb7cbe037a353e5",
+    "bytes": 245198
+  },
+  {
+    "tier": "locked_test",
+    "file": "rhizobium_agrobacterium__Rhizobium_etli.json",
+    "sha256": "d232df66df1d200ec22087730efd23b4d20254e54444ccbfb7f80dcb8deeef97",
+    "bytes": 125744
+  },
+  {
+    "tier": "locked_test",
+    "file": "rhizobium_agrobacterium__Rhizobium_leguminosarum.json",
+    "sha256": "f450e611351554c86b5c918322da6fe5d241c04920d00f4cc5b5bb0037862e4d",
+    "bytes": 280111
+  },
+  {
+    "tier": "locked_test",
+    "file": "rhizobium_agrobacterium__Sinorhizobium_meliloti.json",
+    "sha256": "ea640772e697d73c14620cb240141e90bbe073dcfbb4aadd30c398faf09d8d31",
+    "bytes": 184348
+  },
+  {
+    "tier": "locked_test",
+    "file": "rothia_micrococcaceae__Arthrobacter_globiformis.json",
+    "sha256": "3bbc7733320d35b64b557f617f644d948341376caf96e83850f8040a1b7b1656",
+    "bytes": 248850
+  },
+  {
+    "tier": "locked_test",
+    "file": "rothia_micrococcaceae__Kocuria_rhizophila.json",
+    "sha256": "6d51f25c4f9e3efad422f3dd9ccaa2df262c7aa959da9795d73d20aaa6b0daf3",
+    "bytes": 206804
+  },
+  {
+    "tier": "locked_test",
+    "file": "rothia_micrococcaceae__Micrococcus_luteus.json",
+    "sha256": "dba058b3ae7b7edde64c516dcbf325985446b7e140d5cd6d9cd62a75f24e84e4",
+    "bytes": 215093
+  },
+  {
+    "tier": "locked_test",
+    "file": "rothia_micrococcaceae__Rothia_dentocariosa.json",
+    "sha256": "c084452f280cfbd282838f44a9af50ab19922db4058641f94edb59a8d82a34e3",
+    "bytes": 55868
+  },
+  {
+    "tier": "locked_test",
+    "file": "rothia_micrococcaceae__Rothia_mucilaginosa.json",
+    "sha256": "3d262107d2fce3d502cf2124ca5b6f0b503719b1bcdc2f812ecfe645c6650229",
+    "bytes": 48243
+  },
+  {
+    "tier": "locked_test",
+    "file": "sphingomonas__Novosphingobium_aromaticivorans.json",
+    "sha256": "374f4f16bdaae59c6807a42980bc8559d18e706c3efb532e1f90c86b0ecb6645",
+    "bytes": 42380
+  },
+  {
+    "tier": "locked_test",
+    "file": "sphingomonas__Sphingobium_yanoikuyae.json",
+    "sha256": "c094880b5add775b38a08430000ea59d50f16684644cf097c1be34edec1f8e08",
+    "bytes": 142779
+  },
+  {
+    "tier": "locked_test",
+    "file": "sphingomonas__Sphingomonas_paucimobilis.json",
+    "sha256": "eb72262bfe6060ec539b3d9ad558aea09b74b7a1a7e164dc8ba55928559de112",
+    "bytes": 150001
+  },
+  {
+    "tier": "locked_test",
+    "file": "sphingomonas__Sphingopyxis_alaskensis.json",
+    "sha256": "2a2a86c314d636545ddacd5ad97850a353db00e4c6afea25713da50c57a1bb75",
+    "bytes": 22852
+  },
+  {
+    "tier": "locked_test",
+    "file": "stenotrophomonas__Lysobacter_enzymogenes.json",
+    "sha256": "46eccf820b756dd1fd10a75f230d9f51910a28c76c5c632906a544509806e64f",
+    "bytes": 55430
+  },
+  {
+    "tier": "locked_test",
+    "file": "stenotrophomonas__Stenotrophomonas_maltophilia.json",
+    "sha256": "0ec56b5200757d78f7f6538eedf430f414811faeed3675e2ff77161e2fb821ba",
+    "bytes": 214623
+  },
+  {
+    "tier": "locked_test",
+    "file": "stenotrophomonas__Stenotrophomonas_rhizophila.json",
+    "sha256": "513db659dd5e87c3945011423107e476cda10f10bbd5c7ba2968ca0abdeb2dd8",
+    "bytes": 208139
+  },
+  {
+    "tier": "locked_test",
+    "file": "stenotrophomonas__Xanthomonas_campestris.json",
+    "sha256": "be8a8ae9c8140b847c9922d689b1760f92cc10eae445424ed7dc18ff1c9f1a00",
+    "bytes": 220397
+  },
+  {
+    "tier": "locked_test",
+    "file": "stenotrophomonas__Xanthomonas_oryzae.json",
+    "sha256": "cf15f0e32e1d4a9f6625dd37676678390a3a22e849cc55ac1a6b278fc43040a6",
+    "bytes": 216889
+  },
+  {
+    "tier": "locked_test",
+    "file": "streptomyces__Streptomyces_albus.json",
+    "sha256": "ed477b31081663fc2cfe97bc302335b2e9f6c79f59f28727071f15cf06ff1831",
+    "bytes": 136153
+  },
+  {
+    "tier": "locked_test",
+    "file": "streptomyces__Streptomyces_coelicolor.json",
+    "sha256": "f2043859bcb5c4d12232b8e7a183625ae7cb9a1f315329341bdf833c71ba521f",
+    "bytes": 139640
+  },
+  {
+    "tier": "locked_test",
+    "file": "streptomyces__Streptomyces_griseus.json",
+    "sha256": "412b5e94b307965850e2597fd0730af9ba87483686634b8d16e0034fa3efeb80",
+    "bytes": 262263
+  },
+  {
+    "tier": "locked_test",
+    "file": "streptomyces__Streptomyces_lividans.json",
+    "sha256": "db63ccf39368dad6b8355c81cf8956286507f7413d461d5ff06f7c521f67a462",
+    "bytes": 49863
+  },
+  {
+    "tier": "locked_test",
+    "file": "streptomyces__Streptomyces_venezuelae.json",
+    "sha256": "6ea692289feb9ab534e7b4cd20f04280fffe2318966f08ac678d4239f03d2c39",
+    "bytes": 146068
+  },
+  {
+    "tier": "locked_test",
+    "file": "veillonella__Veillonella_atypica.json",
+    "sha256": "a48a4cb456cf1921a5f8208106d5602010ed3165479464919dd55678abc62751",
+    "bytes": 40639
+  },
+  {
+    "tier": "locked_test",
+    "file": "veillonella__Veillonella_dispar.json",
+    "sha256": "2fa5c94a824821d12bace925c085944a9f58b569646b428649e6e82ec53b488d",
+    "bytes": 47356
+  },
+  {
+    "tier": "locked_test",
+    "file": "veillonella__Veillonella_parvula.json",
+    "sha256": "c79ec1d4cc77fa089165e8c1c91fba43da9342d5f2486a134e6773c2b86ab66e",
+    "bytes": 83643
+  },
+  {
+    "tier": "locked_test",
+    "file": "veillonella__Veillonella_rogosae.json",
+    "sha256": "65186fa048d02726efa502f18e5a203d146d4af6f5ced501ffa38f0ed02e22e6",
+    "bytes": 26197
+  },
+  {
+    "tier": "hard_panels",
+    "file": "bacillus_subtilis_subsp__Bacillus_amyloliquefaciens.json",
+    "sha256": "e98b9517480bacd3e4c52c702915d75940d276189e1a23b4bc7fc702f4a53154",
+    "bytes": 252560
+  },
+  {
+    "tier": "hard_panels",
+    "file": "bacillus_subtilis_subsp__Bacillus_subtilis_subsp_inaquosorum.json",
+    "sha256": "eb630c9026a25ef236d26061e50b1e5764ec0cd5f5372116cb37978b30a24a01",
+    "bytes": 344123
+  },
+  {
+    "tier": "hard_panels",
+    "file": "bacillus_subtilis_subsp__Bacillus_subtilis_subsp_spizizenii.json",
+    "sha256": "9b59f182304981d38cfc76557ca88b69a87add496b49bcbad6c41efbbdbfab17",
+    "bytes": 239120
+  },
+  {
+    "tier": "hard_panels",
+    "file": "bacillus_subtilis_subsp__Bacillus_subtilis_subsp_subtilis.json",
+    "sha256": "1efb6147855fa87ad332c079ad645dae02cca9be731b37054ccb704f9da467ab",
+    "bytes": 251534
+  },
+  {
+    "tier": "hard_panels",
+    "file": "bradyrhizobium__Bradyrhizobium_diazoefficiens.json",
+    "sha256": "9b3d69296fed161618d6e4e142733c114a1707ca2618ed6ac30cb144939167e0",
+    "bytes": 122989
+  },
+  {
+    "tier": "hard_panels",
+    "file": "bradyrhizobium__Bradyrhizobium_elkanii.json",
+    "sha256": "043eb667f030540f211df18120f100cba822a0da77a5873e0437d95eece4d9fc",
+    "bytes": 227190
+  },
+  {
+    "tier": "hard_panels",
+    "file": "bradyrhizobium__Bradyrhizobium_japonicum.json",
+    "sha256": "76bdab3e53fc6b8de8274a41d94c133c1f34d064167445ac67e511f007d0513d",
+    "bytes": 208465
+  },
+  {
+    "tier": "hard_panels",
+    "file": "bradyrhizobium__Nitrobacter_winogradskyi.json",
+    "sha256": "f20205d2fe64c9e9768566361193a4085074d39df800020a7a50a69698dea6ca",
+    "bytes": 17401
+  },
+  {
+    "tier": "hard_panels",
+    "file": "burkholderia_cepacia_complex__Burkholderia_ambifaria.json",
+    "sha256": "a279eb7e3d6b5927e11270d00aa50ea9d185b10f83bc04f0230fbebe5f900d14",
+    "bytes": 242534
+  },
+  {
+    "tier": "hard_panels",
+    "file": "burkholderia_cepacia_complex__Burkholderia_cenocepacia.json",
+    "sha256": "c21c7643b0faf6e1130089357ae1ee2e49ac2b0fb90f3253bb1a118dd2ab1fca",
+    "bytes": 275560
+  },
+  {
+    "tier": "hard_panels",
+    "file": "burkholderia_cepacia_complex__Burkholderia_multivorans.json",
+    "sha256": "f14e6770a615f9b5aa48fa49b84aa66aef40e119361179453f54ebb203666daa",
+    "bytes": 66384
+  },
+  {
+    "tier": "hard_panels",
+    "file": "burkholderia_cepacia_complex__Burkholderia_stabilis.json",
+    "sha256": "4c23f7805ade46e22b2927689f07d1b1ee1578e5d542134a925df72bcb96e0be",
+    "bytes": 144097
+  },
+  {
+    "tier": "hard_panels",
+    "file": "burkholderia_cepacia_complex__Burkholderia_vietnamiensis.json",
+    "sha256": "aec459934516dc84ed8183a35b794b04835cb3b7b880f78d37293f7ba01b70ab",
+    "bytes": 173148
+  },
+  {
+    "tier": "hard_panels",
+    "file": "campylobacter_jejuni_subsp__Campylobacter_coli.json",
+    "sha256": "d3a6bed1cb7e69d4b7e29fb585edb17084b26cf7ff96d3b0aac834d492518366",
+    "bytes": 192316
+  },
+  {
+    "tier": "hard_panels",
+    "file": "campylobacter_jejuni_subsp__Campylobacter_jejuni_subsp_doylei.json",
+    "sha256": "b0258e70edd5cf248c1d79d6133c602be6a5b150e256f2e929e429109807794e",
+    "bytes": 1964
+  },
+  {
+    "tier": "hard_panels",
+    "file": "campylobacter_jejuni_subsp__Campylobacter_jejuni_subsp_jejuni.json",
+    "sha256": "2ab4f44d544948c9438fb47dbf7b88dd688e58361d7e4f97eeaf4cb0f629e40f",
+    "bytes": 100454
+  },
+  {
+    "tier": "hard_panels",
+    "file": "clostridium_botulinum_groups__Clostridium_botulinum.json",
+    "sha256": "a046f1eb7dc19e3346c8b451c4533630251221cc66679ac829cdf1064b8a808c",
+    "bytes": 148314
+  },
+  {
+    "tier": "hard_panels",
+    "file": "clostridium_botulinum_groups__Clostridium_haemolyticum.json",
+    "sha256": "437b7938d42b1013c1642d998537d91835fb67a5da236fb1d1ec8073148d4052",
+    "bytes": 7878
+  },
+  {
+    "tier": "hard_panels",
+    "file": "clostridium_botulinum_groups__Clostridium_novyi.json",
+    "sha256": "18cf8f0ba8d65af9c317c4420d6a165645fc029b555cb69de3bb2cea3e51d35a",
+    "bytes": 23249
+  },
+  {
+    "tier": "hard_panels",
+    "file": "clostridium_botulinum_groups__Clostridium_sporogenes.json",
+    "sha256": "2ef7be946c4a586b5ba6f78cb32c2435d81a358e558d6f21d2606ae47df7002b",
+    "bytes": 166940
+  },
+  {
+    "tier": "hard_panels",
+    "file": "lactobacillus_casei_group__Lacticaseibacillus_casei.json",
+    "sha256": "52708e5a7b7d09caf0e13916f7a8613c89fd7aa5bcc7da6fa0ecded4c4d6b3f0",
+    "bytes": 247217
+  },
+  {
+    "tier": "hard_panels",
+    "file": "lactobacillus_casei_group__Lacticaseibacillus_paracasei.json",
+    "sha256": "542a894e2b2f72f1fb098e1c2723bc847bee573f7a89179088f5e11764fd91ff",
+    "bytes": 390387
+  },
+  {
+    "tier": "hard_panels",
+    "file": "lactobacillus_casei_group__Lacticaseibacillus_rhamnosus.json",
+    "sha256": "ec9680dde7aa86eadf76ecb9293c8986e7c66278181ea0bb210f4eac5b7125a7",
+    "bytes": 381445
+  },
+  {
+    "tier": "hard_panels",
+    "file": "lactobacillus_casei_group__Lacticaseibacillus_zeae.json",
+    "sha256": "2a2877ebf54f3dad312eb04d27965f9198e9078ab92cad615db958f40a05e24e",
+    "bytes": 60750
+  },
+  {
+    "tier": "hard_panels",
+    "file": "lactobacillus_delbrueckii_subsp__Lactobacillus_delbrueckii_subsp_bulgaricus.json",
+    "sha256": "177fc4bb23d38cf626ef2f3745e49543327ef858e3daeba6ad4d48deba196468",
+    "bytes": 280444
+  },
+  {
+    "tier": "hard_panels",
+    "file": "lactobacillus_delbrueckii_subsp__Lactobacillus_delbrueckii_subsp_delbrueckii.json",
+    "sha256": "8cfdbef41ee9005b135d0093cabe32d3f480b5008575307422518ebb36319a19",
+    "bytes": 16502
+  },
+  {
+    "tier": "hard_panels",
+    "file": "lactobacillus_delbrueckii_subsp__Lactobacillus_delbrueckii_subsp_lactis.json",
+    "sha256": "a1fe03207e2d4cf8c7b7807f92915070b86f69ef96890963b9b6118b4796d332",
+    "bytes": 81244
+  },
+  {
+    "tier": "hard_panels",
+    "file": "lactococcus_lactis_subsp__Lactococcus_lactis_subsp_cremoris.json",
+    "sha256": "57456962cf5776ca647510a605ef8e01cf3ea9105d7c6a6bf7462cac2cf6971b",
+    "bytes": 336482
+  },
+  {
+    "tier": "hard_panels",
+    "file": "lactococcus_lactis_subsp__Lactococcus_lactis_subsp_hordniae.json",
+    "sha256": "61a954022a13abb44cd700f647d001a75cbb75fcdc66c5aa0e63b29d80f8bba6",
+    "bytes": 168184
+  },
+  {
+    "tier": "hard_panels",
+    "file": "lactococcus_lactis_subsp__Lactococcus_lactis_subsp_lactis.json",
+    "sha256": "d37f6ee8c83d4619236292e1b97bc2c97c7a83f1e23195b5af6e1722e1b946ea",
+    "bytes": 439610
+  },
+  {
+    "tier": "hard_panels",
+    "file": "mycobacterium_abscessus_subsp__Mycobacterium_abscessus_subsp_abscessus.json",
+    "sha256": "173f4ce0ec884a88f7e83ebf3500d2a4a00af8e98070f43cc0a64423e3f5d182",
+    "bytes": 157242
+  },
+  {
+    "tier": "hard_panels",
+    "file": "mycobacterium_abscessus_subsp__Mycobacterium_abscessus_subsp_bolletii.json",
+    "sha256": "66beea3fd6382ba005c1792b6b174869d5bcfb84da34a84b021601e086ca91d4",
+    "bytes": 14123
+  },
+  {
+    "tier": "hard_panels",
+    "file": "mycobacterium_abscessus_subsp__Mycobacterium_abscessus_subsp_massiliense.json",
+    "sha256": "981a283675a4ec00670fe782961a457aaf458a185f3d0c849e4713200664a2a4",
+    "bytes": 76447
+  },
+  {
+    "tier": "hard_panels",
+    "file": "nostoc_anabaena__Anabaena_variabilis.json",
+    "sha256": "24dca2df8139349fa1a678f913a48431b251299718975ab5236e9428c71185c5",
+    "bytes": 61906
+  },
+  {
+    "tier": "hard_panels",
+    "file": "nostoc_anabaena__Aphanizomenon_flos-aquae.json",
+    "sha256": "fa0c57eaa7b756c9000ca53474ef224a524735dd8cc74666743dcd421dc41602",
+    "bytes": 51305
+  },
+  {
+    "tier": "hard_panels",
+    "file": "nostoc_anabaena__Nostoc_commune.json",
+    "sha256": "153619b19e8ec08f4a323ded9f6f637017719fb0c2f711357a8594c6b8f60990",
+    "bytes": 58173
+  },
+  {
+    "tier": "hard_panels",
+    "file": "nostoc_anabaena__Nostoc_punctiforme.json",
+    "sha256": "3a69efd0e1bb73818c50598a881d9e8861e949d446f4f3dc467a87dfc5723179",
+    "bytes": 65763
+  },
+  {
+    "tier": "hard_panels",
+    "file": "pectobacterium_dickeya__Dickeya_dadantii.json",
+    "sha256": "b436bf0173f6241709747ef8c3bfc6c7ede5d4412ff44d991bdcfed78c9b201f",
+    "bytes": 70358
+  },
+  {
+    "tier": "hard_panels",
+    "file": "pectobacterium_dickeya__Dickeya_solani.json",
+    "sha256": "9dca1c4693b27ce8a7ab1cf1ac5fa113fc22e872ba381435d06ac01209ab2483",
+    "bytes": 11274
+  },
+  {
+    "tier": "hard_panels",
+    "file": "pectobacterium_dickeya__Pectobacterium_atrosepticum.json",
+    "sha256": "d69aeb77b64b47ef149d6a80c0d5530602f0e4534df8022d3bd4f3085659ee48",
+    "bytes": 207651
+  },
+  {
+    "tier": "hard_panels",
+    "file": "pectobacterium_dickeya__Pectobacterium_brasiliense.json",
+    "sha256": "05d1811116d48c93ec62e4a0cb9ab9253c32c25ee30461e3f992844dc9eae81c",
+    "bytes": 385451
+  },
+  {
+    "tier": "hard_panels",
+    "file": "pectobacterium_dickeya__Pectobacterium_carotovorum.json",
+    "sha256": "171bf33a56cedadbf0569f1e7232586e796b7545771add43ee468b0b84b156f5",
+    "bytes": 281857
+  },
+  {
+    "tier": "hard_panels",
+    "file": "pseudomonas_fluorescens_group__Pseudomonas_chlororaphis.json",
+    "sha256": "2e7a9a86274ccc14c0df5bd2569f24b10f89b5595efd7dc2b4b777281441a937",
+    "bytes": 178118
+  },
+  {
+    "tier": "hard_panels",
+    "file": "pseudomonas_fluorescens_group__Pseudomonas_fluorescens.json",
+    "sha256": "7626a87e8e51a0f2168b4a7f85be2df464bd6c750c7292f50ad7edd83218c93e",
+    "bytes": 187670
+  },
+  {
+    "tier": "hard_panels",
+    "file": "pseudomonas_fluorescens_group__Pseudomonas_protegens.json",
+    "sha256": "dee20de3d9bc3053457335a9958fc6f964c701c232bb251b0f22558e651fc13e",
+    "bytes": 226711
+  },
+  {
+    "tier": "hard_panels",
+    "file": "pseudomonas_fluorescens_group__Pseudomonas_putida.json",
+    "sha256": "73bc3ca4cd02b2dc48477bebaebd44135282989d77bf4029828eede4c8f8be70",
+    "bytes": 213261
+  },
+  {
+    "tier": "hard_panels",
+    "file": "pseudomonas_fluorescens_group__Pseudomonas_synxantha.json",
+    "sha256": "9531b93e7b356214887030712e551cd90ee0229799b50085da53af282bb7790f",
+    "bytes": 89907
+  },
+  {
+    "tier": "hard_panels",
+    "file": "salmonella_subspecies__Salmonella_enterica_subsp_arizonae.json",
+    "sha256": "fcc56fd0423d43af0d2ce53746473c75abef02f4a1fff63477b7af02570c1098",
+    "bytes": 13884
+  },
+  {
+    "tier": "hard_panels",
+    "file": "salmonella_subspecies__Salmonella_enterica_subsp_diarizonae.json",
+    "sha256": "b59824bbf5d00673b5dec6a16c1c6ca933cd7178ea2aa69aecc29b28bf96df9c",
+    "bytes": 3827
+  },
+  {
+    "tier": "hard_panels",
+    "file": "salmonella_subspecies__Salmonella_enterica_subsp_enterica.json",
+    "sha256": "092aba122cfa19e89f53af633cecbacdd860defb640205fc418792885bffbb59",
+    "bytes": 108954
+  },
+  {
+    "tier": "hard_panels",
+    "file": "salmonella_subspecies__Salmonella_enterica_subsp_houtenae.json",
+    "sha256": "57d7f9c1adc9d9146f7ea11b2629b52d539c68bee4cbfa2c304985859812b672",
+    "bytes": 7996
+  },
+  {
+    "tier": "hard_panels",
+    "file": "salmonella_subspecies__Salmonella_enterica_subsp_salamae.json",
+    "sha256": "598f8480a8d06990676baa12c38030bc32ab0b5c19b21ff14cb4422b5ae37c0d",
+    "bytes": 9797
+  },
+  {
+    "tier": "hard_panels",
+    "file": "streptococcus_dysgalactiae_subsp__Streptococcus_canis.json",
+    "sha256": "1ab1355521d08deec070d2d6c92977513744789790763fb68061adf69c8b4b05",
+    "bytes": 96907
+  },
+  {
+    "tier": "hard_panels",
+    "file": "streptococcus_dysgalactiae_subsp__Streptococcus_dysgalactiae_subsp_dysgalactiae.json",
+    "sha256": "df526c7b1a7b695c14a4295a6b2fc1e1fa75facf54c40c35c0a1a1beb73dfdae",
+    "bytes": 28792
+  },
+  {
+    "tier": "hard_panels",
+    "file": "streptococcus_dysgalactiae_subsp__Streptococcus_dysgalactiae_subsp_equisimilis.json",
+    "sha256": "54f0b7c37642be222317e67dc6ca3eb45625f6b75fef2e4d5126a88c6c2fd22d",
+    "bytes": 83913
+  },
+  {
+    "tier": "hard_panels",
+    "file": "streptococcus_dysgalactiae_subsp__Streptococcus_pyogenes.json",
+    "sha256": "5c4e1dfcc2b6c291ec57102851b3e19b75f89c6024085f88e7551f06cc54a3de",
+    "bytes": 254520
+  },
+  {
+    "tier": "hard_panels",
+    "file": "xanthomonas_campestris_pv__Xanthomonas_arboricola.json",
+    "sha256": "d3f59cc92a503de4fcc5d940721e0ddac0f731f5f69a036649c1df1b26b00471",
+    "bytes": 295350
+  },
+  {
+    "tier": "hard_panels",
+    "file": "xanthomonas_campestris_pv__Xanthomonas_axonopodis.json",
+    "sha256": "12c30563c663e7d67557f9df752782693caf7165ccfe56d65c901ad5165ab7a5",
+    "bytes": 133497
+  },
+  {
+    "tier": "hard_panels",
+    "file": "xanthomonas_campestris_pv__Xanthomonas_campestris.json",
+    "sha256": "acdefe6acbbf98487e68e03569fdd6cda2d9246a09ffac5c6ea95f2d885d69cb",
+    "bytes": 221309
+  },
+  {
+    "tier": "hard_panels",
+    "file": "xanthomonas_campestris_pv__Xanthomonas_vesicatoria.json",
+    "sha256": "19c7aff8a81ab068c14fa055ca2e3eeebb6268d870950ca30744b202bfd71cd6",
+    "bytes": 28539
+  }
+]
