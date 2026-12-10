@@ -1,4 +1,4 @@
-# 16S-Claims-Revisited — project brief
+# 16S-Resolvability-A-67-Block-Benchmark — project brief
 
 A new, separate paper. Reuses two existing things as tools rather than rebuilding either:
 Regioneer's classical resolvability engine (in-silico PCR + exact-sequence collision +
