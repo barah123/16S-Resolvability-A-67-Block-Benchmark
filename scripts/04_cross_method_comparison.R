@@ -4,6 +4,21 @@
 # and compares them against this project's Regioneer-engine numbers, at the
 # one region both sides score directly: V4.
 #
+# gLM citation (verified directly against the live Zenodo record, not the
+# repository's own draft .zenodo.json, which lists a different, stale author
+# set -- confirmed 10 Dec 2026 by fetching the DOI):
+#   Appiah PY, Ortega-Santos CP, Perez-Losada M. Readout choice, not model
+#   choice, determines whether pretrained genomic language models help: a
+#   pre-registered benchmark on fine-scale 16S rRNA discrimination. Zenodo;
+#   2026. doi:10.5281/zenodo.24086465
+# Data read from commit 3e9783f (branch review-response-sequence-disjoint) of
+# github.com/barah123/Readout-Choice-in-16S-Genomic-Model-Evaluation.
+# Verified 10 Dec 2026: the DOI above archives tag v1.0.0 (commit 0dcc4e9),
+# an ancestor of 3e9783f; `git log v1.0.0..3e9783f -- <these 3 files>` is
+# empty, i.e. these three score files are byte-identical between the two
+# commits -- the exact numbers used below are the ones archived under the
+# DOI, not a later, un-archived revision.
+#
 # Why V4 only, not V3-V4: gLM scores single discrete regions (V1..V9); it has
 # no combined V3+V4 span matching Regioneer's V3-V4_Herlemann2011 assay. V3
 # alone is frequently ineligible/NaN in gLM's own data, so no reliable

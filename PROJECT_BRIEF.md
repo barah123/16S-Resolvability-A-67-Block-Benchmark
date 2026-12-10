@@ -7,6 +7,19 @@ already-QA'd taxon block data. No genomic language model involved — this is a 
 non-ML paper, which sidesteps everything gLM's own benchmark found troubling about that
 mechanism.
 
+**gLM citation** (verified against the live Zenodo record 10 Dec 2026, not the repository's
+own draft `.zenodo.json`, which lists a different, stale author set):
+
+> Appiah PY, Ortega-Santos CP, Perez-Losada M. Readout choice, not model choice, determines
+> whether pretrained genomic language models help: a pre-registered benchmark on fine-scale
+> 16S rRNA discrimination. Zenodo; 2026. doi:10.5281/zenodo.24086465
+
+No separate peer-reviewed or preprint citation exists yet for gLM as of this writing --
+cite only the Zenodo archive above, and update this entry if/when a manuscript is posted or
+published. The specific score files this project reads from (see
+`scripts/04_cross_method_comparison.R`'s header) were verified byte-identical to the v1.0.0
+tag the DOI archives, even though read from a later commit.
+
 ## Research question
 
 For a large, pre-existing set of taxon groups that the literature has specifically claimed
