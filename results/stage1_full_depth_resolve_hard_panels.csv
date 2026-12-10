@@ -1,0 +1,31 @@
+panel,assay,ceiling,lower,min_depth,mean_depth,verdict,target_depth,neighbour_depth,n_observations,n_amplified,n_failed,collision_fraction,n_colliding_haplotypes,basis,block_id,deficit
+Bacillus subtilis subsp. subtilis +3,V3-V4_Herlemann2011,0.717315462576605,,122,135.25,,123,122,552,520,32,0.711864406779661,5,,bacillus_subtilis_subsp,0.282684537423395
+Bacillus subtilis subsp. subtilis +3,V4_515F-806R_Caporaso2012,0.598819265066262,,122,135.25,,123,122,552,524,28,0.866666666666667,4,,bacillus_subtilis_subsp,0.401180734933738
+Bradyrhizobium japonicum +3,V3-V4_Herlemann2011,0.86305256869773,,9,74.25,,109,9,299,294,5,0.768518518518519,3,,bradyrhizobium,0.13694743130227
+Bradyrhizobium japonicum +3,V4_515F-806R_Caporaso2012,0.859216589861751,,9,74.25,,109,9,299,294,5,0.847619047619048,2,,bradyrhizobium,0.140783410138249
+Burkholderia cenocepacia +4,V3-V4_Herlemann2011,0.913249982088155,,34,91,,141,34,463,444,19,0.753731343283582,5,,burkholderia_cepacia_complex,0.0867500179118455
+Burkholderia cenocepacia +4,V4_515F-806R_Caporaso2012,0.692228087816323,,34,91,,141,34,463,447,16,0.851851851851852,3,,burkholderia_cepacia_complex,0.307771912183677
+Campylobacter jejuni subsp. jejuni +2,V3-V4_Herlemann2011,0.612637362637363,,1,50,,50,1,154,146,8,0.980392156862745,1,,campylobacter_jejuni_subsp,0.387362637362637
+Campylobacter jejuni subsp. jejuni +2,V4_515F-806R_Caporaso2012,0.595505617977528,,1,50,,50,1,154,144,10,0.980392156862745,1,,campylobacter_jejuni_subsp,0.404494382022472
+Clostridium botulinum +3,V3-V4_Herlemann2011,0.905405405405405,,3,44,,78,3,181,172,9,0.175675675675676,1,,clostridium_botulinum_groups,0.0945945945945945
+Clostridium botulinum +3,V4_515F-806R_Caporaso2012,0.861788617886179,,3,44,,78,3,181,172,9,0.310810810810811,1,,clostridium_botulinum_groups,0.138211382113821
+Lacticaseibacillus casei +3,V3-V4_Herlemann2011,0.718875851079241,,31,137.5,,125,31,551,527,24,0.764705882352941,3,,lactobacillus_casei_group,0.281124148920759
+Lacticaseibacillus casei +3,V4_515F-806R_Caporaso2012,0.697435100883377,,31,137.5,,125,31,551,521,30,0.805084745762712,2,,lactobacillus_casei_group,0.302564899116623
+Lactobacillus delbrueckii subsp. bulgaricus +2,V3-V4_Herlemann2011,0.977941176470588,,8,62,,138,8,186,181,5,0.0367647058823529,1,,lactobacillus_delbrueckii_subsp,0.0220588235294118
+Lactobacillus delbrueckii subsp. bulgaricus +2,V4_515F-806R_Caporaso2012,0.95985401459854,,8,62,,138,8,186,182,4,0.072992700729927,1,,lactobacillus_delbrueckii_subsp,0.0401459854014596
+Lactococcus lactis subsp. lactis +2,V3-V4_Herlemann2011,0.601280965109065,,85,159.666666666667,,224,85,481,469,12,0.82648401826484,3,,lactococcus_lactis_subsp,0.398719034890935
+Lactococcus lactis subsp. lactis +2,V4_515F-806R_Caporaso2012,0.548210238144299,,85,159.666666666667,,224,85,481,458,23,0.919431279620853,2,,lactococcus_lactis_subsp,0.451789761855702
+Mycobacterium abscessus subsp. abscessus +2,V3-V4_Herlemann2011,0.513157894736842,,6,39.3333333333333,,76,6,120,120,0,0.973684210526316,1,,mycobacterium_abscessus_subsp,0.486842105263158
+Mycobacterium abscessus subsp. abscessus +2,V4_515F-806R_Caporaso2012,0.513157894736842,,6,39.3333333333333,,76,6,120,120,0,0.973684210526316,1,,mycobacterium_abscessus_subsp,0.486842105263158
+Nostoc punctiforme +3,V3-V4_Herlemann2011,0.956521739130435,,26,29.25,,32,26,122,105,17,0.09375,2,,nostoc_anabaena,0.0434782608695652
+Nostoc punctiforme +3,V4_515F-806R_Caporaso2012,0.95679012345679,,26,29.25,,32,26,122,117,5,0.09375,2,,nostoc_anabaena,0.0432098765432098
+Pectobacterium carotovorum +4,V3-V4_Herlemann2011,0.967866884888162,,5,96.6,,144,5,491,487,4,0.780141843971631,6,,pectobacterium_dickeya,0.0321331151118384
+Pectobacterium carotovorum +4,V4_515F-806R_Caporaso2012,0.761494179840391,,5,96.6,,144,5,491,481,10,0.856115107913669,2,,pectobacterium_dickeya,0.238505820159609
+Pseudomonas fluorescens +4,V3-V4_Herlemann2011,0.921832782852094,,44,90.8,,95,44,460,437,23,0.375,7,,pseudomonas_fluorescens_group,0.0781672171479062
+Pseudomonas fluorescens +4,V4_515F-806R_Caporaso2012,0.841919477581242,,44,90.8,,95,44,460,437,23,0.629213483146067,9,,pseudomonas_fluorescens_group,0.158080522418758
+Salmonella enterica subsp. enterica +4,V3-V4_Herlemann2011,0.779069767441861,,1,13.2,,53,1,71,61,10,0.418604651162791,1,,salmonella_subspecies,0.220930232558139
+Salmonella enterica subsp. enterica +4,V4_515F-806R_Caporaso2012,0.709775641025641,,1,13.2,,53,1,71,57,14,0.743589743589744,2,,salmonella_subspecies,0.290224358974359
+Streptococcus dysgalactiae subsp. equisimilis +3,V3-V4_Herlemann2011,0.927990708478513,,14,58.75,,41,14,239,228,11,0.857142857142857,2,,streptococcus_dysgalactiae_subsp,0.0720092915214866
+Streptococcus dysgalactiae subsp. equisimilis +3,V4_515F-806R_Caporaso2012,0.887697668185473,,14,58.75,,41,14,239,237,2,0.857142857142857,2,,streptococcus_dysgalactiae_subsp,0.112302331814527
+Xanthomonas campestris +3,V3-V4_Herlemann2011,0.702059533386967,,15,87.5,,114,15,350,344,6,0.778761061946903,2,,xanthomonas_campestris_pv,0.297940466613033
+Xanthomonas campestris +3,V4_515F-806R_Caporaso2012,0.697281757735976,,15,87.5,,114,15,350,341,9,0.807017543859649,2,,xanthomonas_campestris_pv,0.302718242264024

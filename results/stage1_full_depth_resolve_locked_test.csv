@@ -1,0 +1,45 @@
+panel,assay,ceiling,lower,min_depth,mean_depth,verdict,target_depth,neighbour_depth,n_observations,n_amplified,n_failed,collision_fraction,n_colliding_haplotypes,basis,block_id,deficit
+Acetobacter aceti +3,V3-V4_Herlemann2011,0.980492692126356,,28,58.5,,28,41,243,230,13,0.0625,2,,acetobacteraceae,0.0195073078736443
+Acetobacter aceti +3,V4_515F-806R_Caporaso2012,0.980613805155089,,28,58.5,,28,41,243,238,5,0.0625,2,,acetobacteraceae,0.0193861948449106
+Actinomyces israelii +3,V3-V4_Herlemann2011,,,7,32.5,insufficient_evidence,7,10,136,121,15,,,assay produced no usable product on at least one side,actinomyces,
+Actinomyces israelii +3,V4_515F-806R_Caporaso2012,1,,7,32.5,,7,10,136,127,9,0,0,,actinomyces,0
+Bartonella henselae +3,V3-V4_Herlemann2011,1,,4,7.75,,18,4,36,27,9,0,0,,bartonella,0
+Bartonella henselae +3,V4_515F-806R_Caporaso2012,1,,4,7.75,,18,4,36,29,7,0,0,,bartonella,0
+Brucella melitensis +4,V3-V4_Herlemann2011,0.626126126126126,,16,61,,114,16,311,303,8,0.75,2,,brucella_ochrobactrum,0.373873873873874
+Brucella melitensis +4,V4_515F-806R_Caporaso2012,0.616081305309734,,16,61,,114,16,311,305,6,0.771929824561403,2,,brucella_ochrobactrum,0.383918694690266
+Delftia acidovorans +3,V3-V4_Herlemann2011,1,,76,128.75,,121,76,525,513,12,0,0,,comamonadaceae,0
+Delftia acidovorans +3,V4_515F-806R_Caporaso2012,1,,76,128.75,,121,76,525,514,11,0,0,,comamonadaceae,0
+Cutibacterium acnes +3,V3-V4_Herlemann2011,,,8,53.5,insufficient_evidence,152,8,219,1,218,,,assay produced no usable product on at least one side,cutibacterium,
+Cutibacterium acnes +3,V4_515F-806R_Caporaso2012,,,8,53.5,insufficient_evidence,152,8,219,1,218,,,assay produced no usable product on at least one side,cutibacterium,
+Elizabethkingia meningoseptica +3,V3-V4_Herlemann2011,1,,32,93.75,,131,32,377,368,9,0,0,,flavobacteriaceae,0
+Elizabethkingia meningoseptica +3,V4_515F-806R_Caporaso2012,1,,32,93.75,,131,32,377,365,12,0,0,,flavobacteriaceae,1.11022302462516e-16
+Francisella tularensis +3,V3-V4_Herlemann2011,0.833333333333333,,5,13.75,,24,5,63,62,1,0.962962962962963,4,,francisella,0.166666666666667
+Francisella tularensis +3,V4_515F-806R_Caporaso2012,0.833333333333333,,5,13.75,,24,5,63,63,0,0.962962962962963,2,,francisella,0.166666666666667
+Fusobacterium nucleatum +3,V3-V4_Herlemann2011,1,,5,37.75,,113,5,166,159,7,0,0,,fusobacterium,0
+Fusobacterium nucleatum +3,V4_515F-806R_Caporaso2012,1,,5,37.75,,113,5,166,160,6,0,0,,fusobacterium,0
+Granulicatella adiacens +3,V3-V4_Herlemann2011,1,,4,42.75,,28,4,173,171,2,0,0,,granulicatella,0
+Granulicatella adiacens +3,V4_515F-806R_Caporaso2012,1,,4,42.75,,28,4,173,171,2,0,0,,granulicatella,0
+Leuconostoc mesenteroides +3,V3-V4_Herlemann2011,1,,103,163.5,,103,162,656,638,18,0,0,,leuconostoc,0
+Leuconostoc mesenteroides +3,V4_515F-806R_Caporaso2012,1,,103,163.5,,103,162,656,641,15,0,0,,leuconostoc,0
+Methylobacterium extorquens +3,V3-V4_Herlemann2011,0.888133435192259,,16,79.25,,54,16,326,312,14,0.867924528301887,1,,methylobacterium,0.111866564807741
+Methylobacterium extorquens +3,V4_515F-806R_Caporaso2012,0.868650114155251,,16,79.25,,54,16,326,300,26,0.886792452830189,1,,methylobacterium,0.131349885844749
+Nocardia farcinica +4,V3-V4_Herlemann2011,1,,53,81,,103,53,427,421,6,0,0,,nocardia,0
+Nocardia farcinica +4,V4_515F-806R_Caporaso2012,1,,53,81,,103,53,427,416,11,0,0,,nocardia,0
+Paenibacillus polymyxa +3,V3-V4_Herlemann2011,1,,107,130,,123,107,528,499,29,0,0,,paenibacillus,0
+Paenibacillus polymyxa +3,V4_515F-806R_Caporaso2012,1,,107,130,,123,107,528,502,26,0,0,,paenibacillus,0
+Porphyromonas gingivalis +3,V3-V4_Herlemann2011,1,,3,12.5,,27,3,63,63,0,0,0,,porphyromonas,0
+Porphyromonas gingivalis +3,V4_515F-806R_Caporaso2012,1,,3,12.5,,27,3,63,61,2,0,0,,porphyromonas,0
+Proteus mirabilis +4,V3-V4_Herlemann2011,0.990451388888889,,58,135.8,,183,58,692,661,31,0.92090395480226,2,,proteus_morganellaceae,0.00954861111111094
+Proteus mirabilis +4,V4_515F-806R_Caporaso2012,0.974452554744526,,58,135.8,,183,58,692,664,28,0.922222222222222,1,,proteus_morganellaceae,0.0255474452554743
+Agrobacterium tumefaciens +3,V3-V4_Herlemann2011,0.989961352657005,,62,108.5,,129,62,440,425,15,0.712,3,,rhizobium_agrobacterium,0.0100386473429952
+Agrobacterium tumefaciens +3,V4_515F-806R_Caporaso2012,0.989885016874657,,62,108.5,,129,62,440,418,22,0.717741935483871,3,,rhizobium_agrobacterium,0.0101149831253434
+Rothia mucilaginosa +4,V3-V4_Herlemann2011,1,,24,80.4,,24,29,406,389,17,0,0,,rothia_micrococcaceae,0
+Rothia mucilaginosa +4,V4_515F-806R_Caporaso2012,1,,24,80.4,,24,29,406,388,18,0,0,,rothia_micrococcaceae,0
+Sphingomonas paucimobilis +3,V3-V4_Herlemann2011,0.993421052631579,,7,45.25,,77,7,189,185,4,0.012987012987013,1,,sphingomonas,0.00657894736842124
+Sphingomonas paucimobilis +3,V4_515F-806R_Caporaso2012,0.993421052631579,,7,45.25,,77,7,189,184,5,0.0128205128205128,1,,sphingomonas,0.00657894736842102
+Stenotrophomonas maltophilia +4,V3-V4_Herlemann2011,0.994897959183673,,29,93.6,,108,29,471,446,25,0.0101010101010101,1,,stenotrophomonas,0.00510204081632659
+Stenotrophomonas maltophilia +4,V4_515F-806R_Caporaso2012,0.994949494949495,,29,93.6,,108,29,471,447,24,0.01,1,,stenotrophomonas,0.00505050505050508
+Streptomyces griseus +4,V3-V4_Herlemann2011,0.967557251908397,,24,74.2,,135,24,384,363,21,0.0671641791044776,4,,streptomyces,0.0324427480916034
+Streptomyces griseus +4,V4_515F-806R_Caporaso2012,0.948076923076923,,24,74.2,,135,24,384,357,27,0.105263157894737,5,,streptomyces,0.051923076923077
+Veillonella parvula +3,V3-V4_Herlemann2011,0.967692307692308,,13,24.5,,41,13,102,98,4,0.0975609756097561,2,,veillonella,0.0323076923076924
+Veillonella parvula +3,V4_515F-806R_Caporaso2012,0.904095816464238,,13,24.5,,41,13,102,99,3,0.585365853658537,3,,veillonella,0.0959041835357625
