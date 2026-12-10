@@ -1,137 +1,137 @@
-panel,assay,ceiling,lower,min_depth,mean_depth,verdict,target_depth,neighbour_depth,n_observations,n_amplified,n_failed,collision_fraction,n_colliding_haplotypes,basis,block_id,deficit,tier
-Acinetobacter baumannii +4,V3-V4_Herlemann2011,0.990566037735849,,53,97,,55,53,492,472,20,0.0188679245283019,1,,acinetobacter,0.00943396226415083,development
-Acinetobacter baumannii +4,V4_515F-806R_Caporaso2012,0.986111111111111,,53,97,,55,53,492,456,36,0.0277777777777778,1,,acinetobacter,0.013888888888889,development
-Aeromonas hydrophila +4,V3-V4_Herlemann2011,0.860641368724191,,81,120,,111,81,606,589,17,0.376146788990826,9,,aeromonas,0.139358631275809,development
-Aeromonas hydrophila +4,V4_515F-806R_Caporaso2012,0.61540482144424,,81,120,,111,81,606,589,17,0.863636363636364,2,,aeromonas,0.38459517855576,development
-Bacillus anthracis +4,V3-V4_Herlemann2011,0.619076236263736,,105,114.8,,114,105,574,532,42,0.769230769230769,2,,bacillus_cereus_group,0.380923763736264,development
-Bacillus anthracis +4,V4_515F-806R_Caporaso2012,0.591408681046676,,105,114.8,,114,105,574,526,48,0.82,2,,bacillus_cereus_group,0.408591318953324,development
-Bacteroides fragilis +4,V3-V4_Herlemann2011,0.996688741721854,,71,115,,151,71,587,568,19,0.00662251655629139,1,,bacteroides,0.00331125827814571,development
-Bacteroides fragilis +4,V4_515F-806R_Caporaso2012,0.996688741721855,,71,115,,151,71,587,579,8,0.00662251655629139,1,,bacteroides,0.00331125827814549,development
-Bifidobacterium longum subsp. infantis +2,V3-V4_Herlemann2011,0.740566037735849,,11,27.6666666666667,,22,11,84,82,2,0.857142857142857,1,,bifidobacterium_longum_subsp,0.259433962264151,development
-Bifidobacterium longum subsp. infantis +2,V4_515F-806R_Caporaso2012,0.54,,11,27.6666666666667,,22,11,84,79,5,0.904761904761905,1,,bifidobacterium_longum_subsp,0.46,development
-Bifidobacterium longum +4,V3-V4_Herlemann2011,1,,12,31.4,,30,12,157,152,5,0,0,,bifidobacterium_species,0,development
-Bifidobacterium longum +4,V4_515F-806R_Caporaso2012,0.875,,12,31.4,,30,12,157,154,3,0.96551724137931,1,,bifidobacterium_species,0.125,development
-Bordetella pertussis +4,V3-V4_Herlemann2011,0.988636363636364,,4,14,,6,4,73,63,10,1,1,,bordetella,0.0113636363636362,development
-Bordetella pertussis +4,V4_515F-806R_Caporaso2012,0.988636363636364,,4,14,,6,4,73,60,13,1,1,,bordetella,0.0113636363636364,development
-Borrelia burgdorferi +4,V3-V4_Herlemann2011,1,,3,8.8,,6,3,47,43,4,0,0,,borrelia,0,development
-Borrelia burgdorferi +4,V4_515F-806R_Caporaso2012,,,3,8.8,insufficient_evidence,6,3,47,0,47,,,assay produced no usable product on at least one side,borrelia,,development
-Burkholderia pseudomallei +4,V3-V4_Herlemann2011,0.987562189054726,,18,108,,202,18,544,529,15,0.0248756218905473,1,,burkholderia,0.0124378109452736,development
-Burkholderia pseudomallei +4,V4_515F-806R_Caporaso2012,0.820682313329372,,18,108,,202,18,544,533,11,0.975,1,,burkholderia,0.179317686670628,development
-Campylobacter jejuni +4,V3-V4_Herlemann2011,0.892857142857143,,14,57,,78,14,301,290,11,0.74025974025974,3,,campylobacter,0.107142857142857,development
-Campylobacter jejuni +4,V4_515F-806R_Caporaso2012,0.782458412374143,,14,57,,78,14,301,287,14,0.831168831168831,3,,campylobacter,0.217541587625857,development
-Clostridioides difficile +4,V3-V4_Herlemann2011,1,,36,115.4,,80,36,584,576,8,0,0,,clostridium,0,development
-Clostridioides difficile +4,V4_515F-806R_Caporaso2012,1,,36,115.4,,80,36,584,576,8,0,0,,clostridium,0,development
-Corynebacterium diphtheriae +4,V3-V4_Herlemann2011,1,,17,35.4,,17,20,181,173,8,0,0,,corynebacterium,0,development
-Corynebacterium diphtheriae +4,V4_515F-806R_Caporaso2012,0.970588235294118,,17,35.4,,17,20,181,168,13,0.0588235294117647,1,,corynebacterium,0.0294117647058823,development
-Enterobacter cloacae +4,V3-V4_Herlemann2011,0.908476184461406,,90,111.8,,91,90,563,532,31,0.494252873563218,7,,enterobacter,0.0915238155385939,development
-Enterobacter cloacae +4,V4_515F-806R_Caporaso2012,0.791561934613818,,90,111.8,,91,90,563,534,29,0.818181818181818,4,,enterobacter,0.208438065386182,development
-Enterococcus faecalis +4,V3-V4_Herlemann2011,0.991524961848703,,97,140,,140,97,702,664,38,0.857142857142857,2,,enterococcus,0.00847503815129713,development
-Enterococcus faecalis +4,V4_515F-806R_Caporaso2012,0.673792704518379,,97,140,,140,97,702,679,23,0.917910447761194,2,,enterococcus,0.326207295481622,development
-Escherichia coli +4,V3-V4_Herlemann2011,0.6840570375437,,63,111.2,,141,63,556,504,52,0.37984496124031,2,,escherichia_shigella,0.3159429624563,development
-Escherichia coli +4,V4_515F-806R_Caporaso2012,0.637406412157154,,63,111.2,,141,63,556,464,92,0.883720930232558,1,,escherichia_shigella,0.362593587842846,development
-Haemophilus influenzae +4,V3-V4_Herlemann2011,0.986111111111111,,6,26,,63,6,134,126,8,0.0483870967741936,1,,haemophilus,0.0138888888888888,development
-Haemophilus influenzae +4,V4_515F-806R_Caporaso2012,0.888888888888889,,6,26,,63,6,134,126,8,0.476190476190476,2,,haemophilus,0.111111111111111,development
-Helicobacter pylori +4,V3-V4_Herlemann2011,1,,9,19,,46,9,95,92,3,0,0,,helicobacter,0,development
-Helicobacter pylori +4,V4_515F-806R_Caporaso2012,1,,9,19,,46,9,95,92,3,0,0,,helicobacter,0,development
-Klebsiella pneumoniae +4,V3-V4_Herlemann2011,0.87717803030303,,86,109,,114,86,547,524,23,0.672727272727273,18,,klebsiella,0.12282196969697,development
-Klebsiella pneumoniae +4,V4_515F-806R_Caporaso2012,0.674735833749247,,86,109,,114,86,547,528,19,0.918918918918919,3,,klebsiella,0.325264166250753,development
-Lactobacillus crispatus +4,V3-V4_Herlemann2011,1,,5,155.8,,239,5,782,770,12,0,0,,lactobacillus_vaginal,0,development
-Lactobacillus crispatus +4,V4_515F-806R_Caporaso2012,1,,5,155.8,,239,5,782,775,7,0,0,,lactobacillus_vaginal,0,development
-Legionella pneumophila +3,V3-V4_Herlemann2011,1,,2,15.75,,55,2,65,59,6,0,0,,legionella,0,development
-Legionella pneumophila +3,V4_515F-806R_Caporaso2012,1,,2,15.75,,55,2,65,57,8,0,0,,legionella,0,development
-Leptospira interrogans +4,V3-V4_Herlemann2011,,,4,10,insufficient_evidence,4,6,55,0,55,,,assay produced no usable product on at least one side,leptospira,,development
-Leptospira interrogans +4,V4_515F-806R_Caporaso2012,,,4,10,insufficient_evidence,4,6,55,0,55,,,assay produced no usable product on at least one side,leptospira,,development
-Listeria monocytogenes +4,V3-V4_Herlemann2011,0.622608616283315,,11,40,,70,11,215,193,22,0.78125,1,,listeria,0.377391383716685,development
-Listeria monocytogenes +4,V4_515F-806R_Caporaso2012,0.620192307692308,,11,40,,70,11,215,198,17,0.772727272727273,2,,listeria,0.379807692307693,development
-Mycobacterium tuberculosis +4,V3-V4_Herlemann2011,0.876838235294118,,62,127.6,,102,62,647,645,2,0.705882352941177,1,,mycobacterium,0.123161764705882,development
-Mycobacterium tuberculosis +4,V4_515F-806R_Caporaso2012,0.625996015936255,,62,127.6,,102,62,647,640,7,0.826530612244898,1,,mycobacterium,0.374003984063745,development
-Neisseria meningitidis +4,V3-V4_Herlemann2011,1,,4,65.4,,234,4,327,325,2,0,0,,neisseria,0,development
-Neisseria meningitidis +4,V4_515F-806R_Caporaso2012,1,,4,65.4,,234,4,327,324,3,0,0,,neisseria,0,development
-Prevotella melaninogenica +4,V3-V4_Herlemann2011,1,,12,42,,34,12,220,213,7,0,0,,prevotella,0,development
-Prevotella melaninogenica +4,V4_515F-806R_Caporaso2012,1,,12,42,,34,12,220,213,7,0,0,,prevotella,0,development
-Pseudomonas aeruginosa +4,V3-V4_Herlemann2011,0.994850347103676,,67,97.2,,67,95,490,459,31,0.582089552238806,2,,pseudomonas,0.00514965289632419,development
-Pseudomonas aeruginosa +4,V4_515F-806R_Caporaso2012,0.990515029325513,,67,97.2,,67,95,490,460,30,0.645161290322581,2,,pseudomonas,0.00948497067448684,development
-Salmonella enterica +3,V3-V4_Herlemann2011,0.998263888888889,,72,115.5,,72,89,466,452,14,0.0571428571428571,1,,salmonella_citrobacter,0.00173611111111116,development
-Salmonella enterica +3,V4_515F-806R_Caporaso2012,0.988187523071244,,72,115.5,,72,89,466,445,21,0.0476190476190476,2,,salmonella_citrobacter,0.011812476928756,development
-Staphylococcus aureus +6,V3-V4_Herlemann2011,0.997727272727273,,43,113,,61,43,796,774,22,0.816666666666667,1,,staphylococcus,0.00227272727272732,development
-Staphylococcus aureus +6,V4_515F-806R_Caporaso2012,0.660494533196095,,43,113,,61,43,796,782,14,0.883333333333333,2,,staphylococcus,0.339505466803905,development
-Streptococcus pneumoniae +4,V3-V4_Herlemann2011,0.901954467353952,,37,130.6,,195,37,663,653,10,0.897435897435897,4,,streptococcus_mitis_group,0.0980455326460483,development
-Streptococcus pneumoniae +4,V4_515F-806R_Caporaso2012,0.901954467353952,,37,130.6,,195,37,663,647,16,0.933333333333333,2,,streptococcus_mitis_group,0.098045532646048,development
-Vibrio cholerae +4,V3-V4_Herlemann2011,0.922862623310194,,18,120.4,,163,18,611,585,26,0.751552795031056,2,,vibrio,0.0771373766898063,development
-Vibrio cholerae +4,V4_515F-806R_Caporaso2012,0.919757033248082,,18,120.4,,163,18,611,583,28,0.894409937888199,2,,vibrio,0.0802429667519185,development
-Yersinia pestis +4,V3-V4_Herlemann2011,0.869047619047619,,5,35,,5,19,192,186,6,0.666666666666667,1,,yersinia,0.130952380952381,development
-Yersinia pestis +4,V4_515F-806R_Caporaso2012,0.7,,5,35,,5,19,192,189,3,0.666666666666667,1,,yersinia,0.3,development
-Acetobacter aceti +3,V3-V4_Herlemann2011,0.980492692126356,,28,58.5,,28,41,243,230,13,0.0625,2,,acetobacteraceae,0.0195073078736443,locked_test
-Acetobacter aceti +3,V4_515F-806R_Caporaso2012,0.980613805155089,,28,58.5,,28,41,243,238,5,0.0625,2,,acetobacteraceae,0.0193861948449106,locked_test
-Actinomyces israelii +3,V3-V4_Herlemann2011,,,7,32.5,insufficient_evidence,7,10,136,121,15,,,assay produced no usable product on at least one side,actinomyces,,locked_test
-Actinomyces israelii +3,V4_515F-806R_Caporaso2012,1,,7,32.5,,7,10,136,127,9,0,0,,actinomyces,0,locked_test
-Bartonella henselae +3,V3-V4_Herlemann2011,1,,4,7.75,,18,4,36,27,9,0,0,,bartonella,0,locked_test
-Bartonella henselae +3,V4_515F-806R_Caporaso2012,1,,4,7.75,,18,4,36,29,7,0,0,,bartonella,0,locked_test
-Brucella melitensis +4,V3-V4_Herlemann2011,0.626126126126126,,16,61,,114,16,311,303,8,0.75,2,,brucella_ochrobactrum,0.373873873873874,locked_test
-Brucella melitensis +4,V4_515F-806R_Caporaso2012,0.616081305309734,,16,61,,114,16,311,305,6,0.771929824561403,2,,brucella_ochrobactrum,0.383918694690266,locked_test
-Delftia acidovorans +3,V3-V4_Herlemann2011,1,,76,128.75,,121,76,525,513,12,0,0,,comamonadaceae,0,locked_test
-Delftia acidovorans +3,V4_515F-806R_Caporaso2012,1,,76,128.75,,121,76,525,514,11,0,0,,comamonadaceae,0,locked_test
-Cutibacterium acnes +3,V3-V4_Herlemann2011,,,8,53.5,insufficient_evidence,152,8,219,1,218,,,assay produced no usable product on at least one side,cutibacterium,,locked_test
-Cutibacterium acnes +3,V4_515F-806R_Caporaso2012,,,8,53.5,insufficient_evidence,152,8,219,1,218,,,assay produced no usable product on at least one side,cutibacterium,,locked_test
-Elizabethkingia meningoseptica +3,V3-V4_Herlemann2011,1,,32,93.75,,131,32,377,368,9,0,0,,flavobacteriaceae,0,locked_test
-Elizabethkingia meningoseptica +3,V4_515F-806R_Caporaso2012,1,,32,93.75,,131,32,377,365,12,0,0,,flavobacteriaceae,1.11022302462516e-16,locked_test
-Francisella tularensis +3,V3-V4_Herlemann2011,0.833333333333333,,5,13.75,,24,5,63,62,1,0.962962962962963,4,,francisella,0.166666666666667,locked_test
-Francisella tularensis +3,V4_515F-806R_Caporaso2012,0.833333333333333,,5,13.75,,24,5,63,63,0,0.962962962962963,2,,francisella,0.166666666666667,locked_test
-Fusobacterium nucleatum +3,V3-V4_Herlemann2011,1,,5,37.75,,113,5,166,159,7,0,0,,fusobacterium,0,locked_test
-Fusobacterium nucleatum +3,V4_515F-806R_Caporaso2012,1,,5,37.75,,113,5,166,160,6,0,0,,fusobacterium,0,locked_test
-Granulicatella adiacens +3,V3-V4_Herlemann2011,1,,4,42.75,,28,4,173,171,2,0,0,,granulicatella,0,locked_test
-Granulicatella adiacens +3,V4_515F-806R_Caporaso2012,1,,4,42.75,,28,4,173,171,2,0,0,,granulicatella,0,locked_test
-Leuconostoc mesenteroides +3,V3-V4_Herlemann2011,1,,103,163.5,,103,162,656,638,18,0,0,,leuconostoc,0,locked_test
-Leuconostoc mesenteroides +3,V4_515F-806R_Caporaso2012,1,,103,163.5,,103,162,656,641,15,0,0,,leuconostoc,0,locked_test
-Methylobacterium extorquens +3,V3-V4_Herlemann2011,0.888133435192259,,16,79.25,,54,16,326,312,14,0.867924528301887,1,,methylobacterium,0.111866564807741,locked_test
-Methylobacterium extorquens +3,V4_515F-806R_Caporaso2012,0.868650114155251,,16,79.25,,54,16,326,300,26,0.886792452830189,1,,methylobacterium,0.131349885844749,locked_test
-Nocardia farcinica +4,V3-V4_Herlemann2011,1,,53,81,,103,53,427,421,6,0,0,,nocardia,0,locked_test
-Nocardia farcinica +4,V4_515F-806R_Caporaso2012,1,,53,81,,103,53,427,416,11,0,0,,nocardia,0,locked_test
-Paenibacillus polymyxa +3,V3-V4_Herlemann2011,1,,107,130,,123,107,528,499,29,0,0,,paenibacillus,0,locked_test
-Paenibacillus polymyxa +3,V4_515F-806R_Caporaso2012,1,,107,130,,123,107,528,502,26,0,0,,paenibacillus,0,locked_test
-Porphyromonas gingivalis +3,V3-V4_Herlemann2011,1,,3,12.5,,27,3,63,63,0,0,0,,porphyromonas,0,locked_test
-Porphyromonas gingivalis +3,V4_515F-806R_Caporaso2012,1,,3,12.5,,27,3,63,61,2,0,0,,porphyromonas,0,locked_test
-Proteus mirabilis +4,V3-V4_Herlemann2011,0.990451388888889,,58,135.8,,183,58,692,661,31,0.92090395480226,2,,proteus_morganellaceae,0.00954861111111094,locked_test
-Proteus mirabilis +4,V4_515F-806R_Caporaso2012,0.974452554744526,,58,135.8,,183,58,692,664,28,0.922222222222222,1,,proteus_morganellaceae,0.0255474452554743,locked_test
-Agrobacterium tumefaciens +3,V3-V4_Herlemann2011,0.989961352657005,,62,108.5,,129,62,440,425,15,0.712,3,,rhizobium_agrobacterium,0.0100386473429952,locked_test
-Agrobacterium tumefaciens +3,V4_515F-806R_Caporaso2012,0.989885016874657,,62,108.5,,129,62,440,418,22,0.717741935483871,3,,rhizobium_agrobacterium,0.0101149831253434,locked_test
-Rothia mucilaginosa +4,V3-V4_Herlemann2011,1,,24,80.4,,24,29,406,389,17,0,0,,rothia_micrococcaceae,0,locked_test
-Rothia mucilaginosa +4,V4_515F-806R_Caporaso2012,1,,24,80.4,,24,29,406,388,18,0,0,,rothia_micrococcaceae,0,locked_test
-Sphingomonas paucimobilis +3,V3-V4_Herlemann2011,0.993421052631579,,7,45.25,,77,7,189,185,4,0.012987012987013,1,,sphingomonas,0.00657894736842124,locked_test
-Sphingomonas paucimobilis +3,V4_515F-806R_Caporaso2012,0.993421052631579,,7,45.25,,77,7,189,184,5,0.0128205128205128,1,,sphingomonas,0.00657894736842102,locked_test
-Stenotrophomonas maltophilia +4,V3-V4_Herlemann2011,0.994897959183673,,29,93.6,,108,29,471,446,25,0.0101010101010101,1,,stenotrophomonas,0.00510204081632659,locked_test
-Stenotrophomonas maltophilia +4,V4_515F-806R_Caporaso2012,0.994949494949495,,29,93.6,,108,29,471,447,24,0.01,1,,stenotrophomonas,0.00505050505050508,locked_test
-Streptomyces griseus +4,V3-V4_Herlemann2011,0.967557251908397,,24,74.2,,135,24,384,363,21,0.0671641791044776,4,,streptomyces,0.0324427480916034,locked_test
-Streptomyces griseus +4,V4_515F-806R_Caporaso2012,0.948076923076923,,24,74.2,,135,24,384,357,27,0.105263157894737,5,,streptomyces,0.051923076923077,locked_test
-Veillonella parvula +3,V3-V4_Herlemann2011,0.967692307692308,,13,24.5,,41,13,102,98,4,0.0975609756097561,2,,veillonella,0.0323076923076924,locked_test
-Veillonella parvula +3,V4_515F-806R_Caporaso2012,0.904095816464238,,13,24.5,,41,13,102,99,3,0.585365853658537,3,,veillonella,0.0959041835357625,locked_test
-Bacillus subtilis subsp. subtilis +3,V3-V4_Herlemann2011,0.717315462576605,,122,135.25,,123,122,552,520,32,0.711864406779661,5,,bacillus_subtilis_subsp,0.282684537423395,hard_panels
-Bacillus subtilis subsp. subtilis +3,V4_515F-806R_Caporaso2012,0.598819265066262,,122,135.25,,123,122,552,524,28,0.866666666666667,4,,bacillus_subtilis_subsp,0.401180734933738,hard_panels
-Bradyrhizobium japonicum +3,V3-V4_Herlemann2011,0.86305256869773,,9,74.25,,109,9,299,294,5,0.768518518518519,3,,bradyrhizobium,0.13694743130227,hard_panels
-Bradyrhizobium japonicum +3,V4_515F-806R_Caporaso2012,0.859216589861751,,9,74.25,,109,9,299,294,5,0.847619047619048,2,,bradyrhizobium,0.140783410138249,hard_panels
-Burkholderia cenocepacia +4,V3-V4_Herlemann2011,0.913249982088155,,34,91,,141,34,463,444,19,0.753731343283582,5,,burkholderia_cepacia_complex,0.0867500179118455,hard_panels
-Burkholderia cenocepacia +4,V4_515F-806R_Caporaso2012,0.692228087816323,,34,91,,141,34,463,447,16,0.851851851851852,3,,burkholderia_cepacia_complex,0.307771912183677,hard_panels
-Campylobacter jejuni subsp. jejuni +2,V3-V4_Herlemann2011,0.612637362637363,,1,50,,50,1,154,146,8,0.980392156862745,1,,campylobacter_jejuni_subsp,0.387362637362637,hard_panels
-Campylobacter jejuni subsp. jejuni +2,V4_515F-806R_Caporaso2012,0.595505617977528,,1,50,,50,1,154,144,10,0.980392156862745,1,,campylobacter_jejuni_subsp,0.404494382022472,hard_panels
-Clostridium botulinum +3,V3-V4_Herlemann2011,0.905405405405405,,3,44,,78,3,181,172,9,0.175675675675676,1,,clostridium_botulinum_groups,0.0945945945945945,hard_panels
-Clostridium botulinum +3,V4_515F-806R_Caporaso2012,0.861788617886179,,3,44,,78,3,181,172,9,0.310810810810811,1,,clostridium_botulinum_groups,0.138211382113821,hard_panels
-Lacticaseibacillus casei +3,V3-V4_Herlemann2011,0.718875851079241,,31,137.5,,125,31,551,527,24,0.764705882352941,3,,lactobacillus_casei_group,0.281124148920759,hard_panels
-Lacticaseibacillus casei +3,V4_515F-806R_Caporaso2012,0.697435100883377,,31,137.5,,125,31,551,521,30,0.805084745762712,2,,lactobacillus_casei_group,0.302564899116623,hard_panels
-Lactobacillus delbrueckii subsp. bulgaricus +2,V3-V4_Herlemann2011,0.977941176470588,,8,62,,138,8,186,181,5,0.0367647058823529,1,,lactobacillus_delbrueckii_subsp,0.0220588235294118,hard_panels
-Lactobacillus delbrueckii subsp. bulgaricus +2,V4_515F-806R_Caporaso2012,0.95985401459854,,8,62,,138,8,186,182,4,0.072992700729927,1,,lactobacillus_delbrueckii_subsp,0.0401459854014596,hard_panels
-Lactococcus lactis subsp. lactis +2,V3-V4_Herlemann2011,0.601280965109065,,85,159.666666666667,,224,85,481,469,12,0.82648401826484,3,,lactococcus_lactis_subsp,0.398719034890935,hard_panels
-Lactococcus lactis subsp. lactis +2,V4_515F-806R_Caporaso2012,0.548210238144299,,85,159.666666666667,,224,85,481,458,23,0.919431279620853,2,,lactococcus_lactis_subsp,0.451789761855702,hard_panels
-Mycobacterium abscessus subsp. abscessus +2,V3-V4_Herlemann2011,0.513157894736842,,6,39.3333333333333,,76,6,120,120,0,0.973684210526316,1,,mycobacterium_abscessus_subsp,0.486842105263158,hard_panels
-Mycobacterium abscessus subsp. abscessus +2,V4_515F-806R_Caporaso2012,0.513157894736842,,6,39.3333333333333,,76,6,120,120,0,0.973684210526316,1,,mycobacterium_abscessus_subsp,0.486842105263158,hard_panels
-Nostoc punctiforme +3,V3-V4_Herlemann2011,0.956521739130435,,26,29.25,,32,26,122,105,17,0.09375,2,,nostoc_anabaena,0.0434782608695652,hard_panels
-Nostoc punctiforme +3,V4_515F-806R_Caporaso2012,0.95679012345679,,26,29.25,,32,26,122,117,5,0.09375,2,,nostoc_anabaena,0.0432098765432098,hard_panels
-Pectobacterium carotovorum +4,V3-V4_Herlemann2011,0.967866884888162,,5,96.6,,144,5,491,487,4,0.780141843971631,6,,pectobacterium_dickeya,0.0321331151118384,hard_panels
-Pectobacterium carotovorum +4,V4_515F-806R_Caporaso2012,0.761494179840391,,5,96.6,,144,5,491,481,10,0.856115107913669,2,,pectobacterium_dickeya,0.238505820159609,hard_panels
-Pseudomonas fluorescens +4,V3-V4_Herlemann2011,0.921832782852094,,44,90.8,,95,44,460,437,23,0.375,7,,pseudomonas_fluorescens_group,0.0781672171479062,hard_panels
-Pseudomonas fluorescens +4,V4_515F-806R_Caporaso2012,0.841919477581242,,44,90.8,,95,44,460,437,23,0.629213483146067,9,,pseudomonas_fluorescens_group,0.158080522418758,hard_panels
-Salmonella enterica subsp. enterica +4,V3-V4_Herlemann2011,0.779069767441861,,1,13.2,,53,1,71,61,10,0.418604651162791,1,,salmonella_subspecies,0.220930232558139,hard_panels
-Salmonella enterica subsp. enterica +4,V4_515F-806R_Caporaso2012,0.709775641025641,,1,13.2,,53,1,71,57,14,0.743589743589744,2,,salmonella_subspecies,0.290224358974359,hard_panels
-Streptococcus dysgalactiae subsp. equisimilis +3,V3-V4_Herlemann2011,0.927990708478513,,14,58.75,,41,14,239,228,11,0.857142857142857,2,,streptococcus_dysgalactiae_subsp,0.0720092915214866,hard_panels
-Streptococcus dysgalactiae subsp. equisimilis +3,V4_515F-806R_Caporaso2012,0.887697668185473,,14,58.75,,41,14,239,237,2,0.857142857142857,2,,streptococcus_dysgalactiae_subsp,0.112302331814527,hard_panels
-Xanthomonas campestris +3,V3-V4_Herlemann2011,0.702059533386967,,15,87.5,,114,15,350,344,6,0.778761061946903,2,,xanthomonas_campestris_pv,0.297940466613033,hard_panels
-Xanthomonas campestris +3,V4_515F-806R_Caporaso2012,0.697281757735976,,15,87.5,,114,15,350,341,9,0.807017543859649,2,,xanthomonas_campestris_pv,0.302718242264024,hard_panels
+panel,assay,ceiling,lower,min_depth,mean_depth,verdict,target_depth,neighbour_depth,n_observations,n_amplified,n_failed,collision_fraction,n_colliding_haplotypes,basis,block_id,deficit,tier,thin_reference_flag
+Acinetobacter baumannii +4,V3-V4_Herlemann2011,0.990566037735849,,53,97,"",55,53,492,472,20,0.0188679245283019,1,"",acinetobacter,0.009434,development,FALSE
+Acinetobacter baumannii +4,V4_515F-806R_Caporaso2012,0.986111111111111,,53,97,"",55,53,492,456,36,0.0277777777777778,1,"",acinetobacter,0.013889,development,FALSE
+Aeromonas hydrophila +4,V3-V4_Herlemann2011,0.860641368724191,,81,120,"",111,81,606,589,17,0.376146788990826,9,"",aeromonas,0.139359,development,FALSE
+Aeromonas hydrophila +4,V4_515F-806R_Caporaso2012,0.61540482144424,,81,120,"",111,81,606,589,17,0.863636363636364,2,"",aeromonas,0.384595,development,FALSE
+Bacillus anthracis +4,V3-V4_Herlemann2011,0.619076236263736,,105,114.8,"",114,105,574,532,42,0.769230769230769,2,"",bacillus_cereus_group,0.380924,development,FALSE
+Bacillus anthracis +4,V4_515F-806R_Caporaso2012,0.591408681046676,,105,114.8,"",114,105,574,526,48,0.82,2,"",bacillus_cereus_group,0.408591,development,FALSE
+Bacteroides fragilis +4,V3-V4_Herlemann2011,0.996688741721854,,71,115,"",151,71,587,568,19,0.00662251655629139,1,"",bacteroides,0.003311,development,FALSE
+Bacteroides fragilis +4,V4_515F-806R_Caporaso2012,0.996688741721855,,71,115,"",151,71,587,579,8,0.00662251655629139,1,"",bacteroides,0.003311,development,FALSE
+Bifidobacterium longum subsp. infantis +2,V3-V4_Herlemann2011,0.740566037735849,,11,27.6666666666667,"",22,11,84,82,2,0.857142857142857,1,"",bifidobacterium_longum_subsp,0.259434,development,TRUE
+Bifidobacterium longum subsp. infantis +2,V4_515F-806R_Caporaso2012,0.54,,11,27.6666666666667,"",22,11,84,79,5,0.904761904761905,1,"",bifidobacterium_longum_subsp,0.46,development,TRUE
+Bifidobacterium longum +4,V3-V4_Herlemann2011,1,,12,31.4,"",30,12,157,152,5,0,0,"",bifidobacterium_species,0,development,TRUE
+Bifidobacterium longum +4,V4_515F-806R_Caporaso2012,0.875,,12,31.4,"",30,12,157,154,3,0.96551724137931,1,"",bifidobacterium_species,0.125,development,TRUE
+Bordetella pertussis +4,V3-V4_Herlemann2011,0.988636363636364,,4,14,"",6,4,73,63,10,1,1,"",bordetella,0.011364,development,TRUE
+Bordetella pertussis +4,V4_515F-806R_Caporaso2012,0.988636363636364,,4,14,"",6,4,73,60,13,1,1,"",bordetella,0.011364,development,TRUE
+Borrelia burgdorferi +4,V3-V4_Herlemann2011,1,,3,8.8,"",6,3,47,43,4,0,0,"",borrelia,0,development,TRUE
+Borrelia burgdorferi +4,V4_515F-806R_Caporaso2012,,,3,8.8,insufficient_evidence,6,3,47,0,47,,,assay produced no usable product on at least one side,borrelia,,development,FALSE
+Burkholderia pseudomallei +4,V3-V4_Herlemann2011,0.987562189054726,,18,108,"",202,18,544,529,15,0.0248756218905473,1,"",burkholderia,0.012438,development,FALSE
+Burkholderia pseudomallei +4,V4_515F-806R_Caporaso2012,0.820682313329372,,18,108,"",202,18,544,533,11,0.975,1,"",burkholderia,0.179318,development,FALSE
+Campylobacter jejuni +4,V3-V4_Herlemann2011,0.892857142857143,,14,57,"",78,14,301,290,11,0.74025974025974,3,"",campylobacter,0.107143,development,FALSE
+Campylobacter jejuni +4,V4_515F-806R_Caporaso2012,0.782458412374143,,14,57,"",78,14,301,287,14,0.831168831168831,3,"",campylobacter,0.217542,development,FALSE
+Clostridioides difficile +4,V3-V4_Herlemann2011,1,,36,115.4,"",80,36,584,576,8,0,0,"",clostridium,0,development,FALSE
+Clostridioides difficile +4,V4_515F-806R_Caporaso2012,1,,36,115.4,"",80,36,584,576,8,0,0,"",clostridium,0,development,FALSE
+Corynebacterium diphtheriae +4,V3-V4_Herlemann2011,1,,17,35.4,"",17,20,181,173,8,0,0,"",corynebacterium,0,development,FALSE
+Corynebacterium diphtheriae +4,V4_515F-806R_Caporaso2012,0.970588235294118,,17,35.4,"",17,20,181,168,13,0.0588235294117647,1,"",corynebacterium,0.029412,development,FALSE
+Enterobacter cloacae +4,V3-V4_Herlemann2011,0.908476184461406,,90,111.8,"",91,90,563,532,31,0.494252873563218,7,"",enterobacter,0.091524,development,FALSE
+Enterobacter cloacae +4,V4_515F-806R_Caporaso2012,0.791561934613818,,90,111.8,"",91,90,563,534,29,0.818181818181818,4,"",enterobacter,0.208438,development,FALSE
+Enterococcus faecalis +4,V3-V4_Herlemann2011,0.991524961848703,,97,140,"",140,97,702,664,38,0.857142857142857,2,"",enterococcus,0.008475,development,FALSE
+Enterococcus faecalis +4,V4_515F-806R_Caporaso2012,0.673792704518379,,97,140,"",140,97,702,679,23,0.917910447761194,2,"",enterococcus,0.326207,development,FALSE
+Escherichia coli +4,V3-V4_Herlemann2011,0.6840570375437,,63,111.2,"",141,63,556,504,52,0.37984496124031,2,"",escherichia_shigella,0.315943,development,FALSE
+Escherichia coli +4,V4_515F-806R_Caporaso2012,0.637406412157154,,63,111.2,"",141,63,556,464,92,0.883720930232558,1,"",escherichia_shigella,0.362594,development,FALSE
+Haemophilus influenzae +4,V3-V4_Herlemann2011,0.986111111111111,,6,26,"",63,6,134,126,8,0.0483870967741936,1,"",haemophilus,0.013889,development,TRUE
+Haemophilus influenzae +4,V4_515F-806R_Caporaso2012,0.888888888888889,,6,26,"",63,6,134,126,8,0.476190476190476,2,"",haemophilus,0.111111,development,TRUE
+Helicobacter pylori +4,V3-V4_Herlemann2011,1,,9,19,"",46,9,95,92,3,0,0,"",helicobacter,0,development,TRUE
+Helicobacter pylori +4,V4_515F-806R_Caporaso2012,1,,9,19,"",46,9,95,92,3,0,0,"",helicobacter,0,development,TRUE
+Klebsiella pneumoniae +4,V3-V4_Herlemann2011,0.87717803030303,,86,109,"",114,86,547,524,23,0.672727272727273,18,"",klebsiella,0.122822,development,FALSE
+Klebsiella pneumoniae +4,V4_515F-806R_Caporaso2012,0.674735833749247,,86,109,"",114,86,547,528,19,0.918918918918919,3,"",klebsiella,0.325264,development,FALSE
+Lactobacillus crispatus +4,V3-V4_Herlemann2011,1,,5,155.8,"",239,5,782,770,12,0,0,"",lactobacillus_vaginal,0,development,TRUE
+Lactobacillus crispatus +4,V4_515F-806R_Caporaso2012,1,,5,155.8,"",239,5,782,775,7,0,0,"",lactobacillus_vaginal,0,development,TRUE
+Legionella pneumophila +3,V3-V4_Herlemann2011,1,,2,15.75,"",55,2,65,59,6,0,0,"",legionella,0,development,TRUE
+Legionella pneumophila +3,V4_515F-806R_Caporaso2012,1,,2,15.75,"",55,2,65,57,8,0,0,"",legionella,0,development,TRUE
+Leptospira interrogans +4,V3-V4_Herlemann2011,,,4,10,insufficient_evidence,4,6,55,0,55,,,assay produced no usable product on at least one side,leptospira,,development,FALSE
+Leptospira interrogans +4,V4_515F-806R_Caporaso2012,,,4,10,insufficient_evidence,4,6,55,0,55,,,assay produced no usable product on at least one side,leptospira,,development,FALSE
+Listeria monocytogenes +4,V3-V4_Herlemann2011,0.622608616283315,,11,40,"",70,11,215,193,22,0.78125,1,"",listeria,0.377391,development,TRUE
+Listeria monocytogenes +4,V4_515F-806R_Caporaso2012,0.620192307692308,,11,40,"",70,11,215,198,17,0.772727272727273,2,"",listeria,0.379808,development,TRUE
+Mycobacterium tuberculosis +4,V3-V4_Herlemann2011,0.876838235294118,,62,127.6,"",102,62,647,645,2,0.705882352941177,1,"",mycobacterium,0.123162,development,FALSE
+Mycobacterium tuberculosis +4,V4_515F-806R_Caporaso2012,0.625996015936255,,62,127.6,"",102,62,647,640,7,0.826530612244898,1,"",mycobacterium,0.374004,development,FALSE
+Neisseria meningitidis +4,V3-V4_Herlemann2011,1,,4,65.4,"",234,4,327,325,2,0,0,"",neisseria,0,development,TRUE
+Neisseria meningitidis +4,V4_515F-806R_Caporaso2012,1,,4,65.4,"",234,4,327,324,3,0,0,"",neisseria,0,development,TRUE
+Prevotella melaninogenica +4,V3-V4_Herlemann2011,1,,12,42,"",34,12,220,213,7,0,0,"",prevotella,0,development,TRUE
+Prevotella melaninogenica +4,V4_515F-806R_Caporaso2012,1,,12,42,"",34,12,220,213,7,0,0,"",prevotella,0,development,TRUE
+Pseudomonas aeruginosa +4,V3-V4_Herlemann2011,0.994850347103676,,67,97.2,"",67,95,490,459,31,0.582089552238806,2,"",pseudomonas,0.00515,development,FALSE
+Pseudomonas aeruginosa +4,V4_515F-806R_Caporaso2012,0.990515029325513,,67,97.2,"",67,95,490,460,30,0.645161290322581,2,"",pseudomonas,0.009485,development,FALSE
+Salmonella enterica +3,V3-V4_Herlemann2011,0.998263888888889,,72,115.5,"",72,89,466,452,14,0.0571428571428571,1,"",salmonella_citrobacter,0.001736,development,FALSE
+Salmonella enterica +3,V4_515F-806R_Caporaso2012,0.988187523071244,,72,115.5,"",72,89,466,445,21,0.0476190476190476,2,"",salmonella_citrobacter,0.011812,development,FALSE
+Staphylococcus aureus +6,V3-V4_Herlemann2011,0.997727272727273,,43,113,"",61,43,796,774,22,0.816666666666667,1,"",staphylococcus,0.002273,development,FALSE
+Staphylococcus aureus +6,V4_515F-806R_Caporaso2012,0.660494533196095,,43,113,"",61,43,796,782,14,0.883333333333333,2,"",staphylococcus,0.339505,development,FALSE
+Streptococcus pneumoniae +4,V3-V4_Herlemann2011,0.901954467353952,,37,130.6,"",195,37,663,653,10,0.897435897435897,4,"",streptococcus_mitis_group,0.098046,development,FALSE
+Streptococcus pneumoniae +4,V4_515F-806R_Caporaso2012,0.901954467353952,,37,130.6,"",195,37,663,647,16,0.933333333333333,2,"",streptococcus_mitis_group,0.098046,development,FALSE
+Vibrio cholerae +4,V3-V4_Herlemann2011,0.922862623310194,,18,120.4,"",163,18,611,585,26,0.751552795031056,2,"",vibrio,0.077137,development,FALSE
+Vibrio cholerae +4,V4_515F-806R_Caporaso2012,0.919757033248082,,18,120.4,"",163,18,611,583,28,0.894409937888199,2,"",vibrio,0.080243,development,FALSE
+Yersinia pestis +4,V3-V4_Herlemann2011,0.869047619047619,,5,35,"",5,19,192,186,6,0.666666666666667,1,"",yersinia,0.130952,development,TRUE
+Yersinia pestis +4,V4_515F-806R_Caporaso2012,0.7,,5,35,"",5,19,192,189,3,0.666666666666667,1,"",yersinia,0.3,development,TRUE
+Bacillus subtilis subsp. subtilis +3,V3-V4_Herlemann2011,0.717315462576605,,122,135.25,,123,122,552,520,32,0.711864406779661,5,,bacillus_subtilis_subsp,0.282685,hard_panels,FALSE
+Bacillus subtilis subsp. subtilis +3,V4_515F-806R_Caporaso2012,0.598819265066262,,122,135.25,,123,122,552,524,28,0.866666666666667,4,,bacillus_subtilis_subsp,0.401181,hard_panels,FALSE
+Bradyrhizobium japonicum +3,V3-V4_Herlemann2011,0.86305256869773,,9,74.25,,109,9,299,294,5,0.768518518518519,3,,bradyrhizobium,0.136947,hard_panels,TRUE
+Bradyrhizobium japonicum +3,V4_515F-806R_Caporaso2012,0.859216589861751,,9,74.25,,109,9,299,294,5,0.847619047619048,2,,bradyrhizobium,0.140783,hard_panels,TRUE
+Burkholderia cenocepacia +4,V3-V4_Herlemann2011,0.913249982088155,,34,91,,141,34,463,444,19,0.753731343283582,5,,burkholderia_cepacia_complex,0.08675,hard_panels,FALSE
+Burkholderia cenocepacia +4,V4_515F-806R_Caporaso2012,0.692228087816323,,34,91,,141,34,463,447,16,0.851851851851852,3,,burkholderia_cepacia_complex,0.307772,hard_panels,FALSE
+Campylobacter jejuni subsp. jejuni +2,V3-V4_Herlemann2011,0.612637362637363,,1,50,,50,1,154,146,8,0.980392156862745,1,,campylobacter_jejuni_subsp,0.387363,hard_panels,TRUE
+Campylobacter jejuni subsp. jejuni +2,V4_515F-806R_Caporaso2012,0.595505617977528,,1,50,,50,1,154,144,10,0.980392156862745,1,,campylobacter_jejuni_subsp,0.404494,hard_panels,TRUE
+Clostridium botulinum +3,V3-V4_Herlemann2011,0.905405405405405,,3,44,,78,3,181,172,9,0.175675675675676,1,,clostridium_botulinum_groups,0.094595,hard_panels,TRUE
+Clostridium botulinum +3,V4_515F-806R_Caporaso2012,0.861788617886179,,3,44,,78,3,181,172,9,0.310810810810811,1,,clostridium_botulinum_groups,0.138211,hard_panels,TRUE
+Lacticaseibacillus casei +3,V3-V4_Herlemann2011,0.718875851079241,,31,137.5,,125,31,551,527,24,0.764705882352941,3,,lactobacillus_casei_group,0.281124,hard_panels,FALSE
+Lacticaseibacillus casei +3,V4_515F-806R_Caporaso2012,0.697435100883377,,31,137.5,,125,31,551,521,30,0.805084745762712,2,,lactobacillus_casei_group,0.302565,hard_panels,FALSE
+Lactobacillus delbrueckii subsp. bulgaricus +2,V3-V4_Herlemann2011,0.977941176470588,,8,62,,138,8,186,181,5,0.0367647058823529,1,,lactobacillus_delbrueckii_subsp,0.022059,hard_panels,TRUE
+Lactobacillus delbrueckii subsp. bulgaricus +2,V4_515F-806R_Caporaso2012,0.95985401459854,,8,62,,138,8,186,182,4,0.072992700729927,1,,lactobacillus_delbrueckii_subsp,0.040146,hard_panels,TRUE
+Lactococcus lactis subsp. lactis +2,V3-V4_Herlemann2011,0.601280965109065,,85,159.666666666667,,224,85,481,469,12,0.82648401826484,3,,lactococcus_lactis_subsp,0.398719,hard_panels,FALSE
+Lactococcus lactis subsp. lactis +2,V4_515F-806R_Caporaso2012,0.548210238144299,,85,159.666666666667,,224,85,481,458,23,0.919431279620853,2,,lactococcus_lactis_subsp,0.45179,hard_panels,FALSE
+Mycobacterium abscessus subsp. abscessus +2,V3-V4_Herlemann2011,0.513157894736842,,6,39.3333333333333,,76,6,120,120,0,0.973684210526316,1,,mycobacterium_abscessus_subsp,0.486842,hard_panels,TRUE
+Mycobacterium abscessus subsp. abscessus +2,V4_515F-806R_Caporaso2012,0.513157894736842,,6,39.3333333333333,,76,6,120,120,0,0.973684210526316,1,,mycobacterium_abscessus_subsp,0.486842,hard_panels,TRUE
+Nostoc punctiforme +3,V3-V4_Herlemann2011,0.956521739130435,,26,29.25,,32,26,122,105,17,0.09375,2,,nostoc_anabaena,0.043478,hard_panels,FALSE
+Nostoc punctiforme +3,V4_515F-806R_Caporaso2012,0.95679012345679,,26,29.25,,32,26,122,117,5,0.09375,2,,nostoc_anabaena,0.04321,hard_panels,FALSE
+Pectobacterium carotovorum +4,V3-V4_Herlemann2011,0.967866884888162,,5,96.6,,144,5,491,487,4,0.780141843971631,6,,pectobacterium_dickeya,0.032133,hard_panels,TRUE
+Pectobacterium carotovorum +4,V4_515F-806R_Caporaso2012,0.761494179840391,,5,96.6,,144,5,491,481,10,0.856115107913669,2,,pectobacterium_dickeya,0.238506,hard_panels,TRUE
+Pseudomonas fluorescens +4,V3-V4_Herlemann2011,0.921832782852094,,44,90.8,,95,44,460,437,23,0.375,7,,pseudomonas_fluorescens_group,0.078167,hard_panels,FALSE
+Pseudomonas fluorescens +4,V4_515F-806R_Caporaso2012,0.841919477581242,,44,90.8,,95,44,460,437,23,0.629213483146067,9,,pseudomonas_fluorescens_group,0.158081,hard_panels,FALSE
+Salmonella enterica subsp. enterica +4,V3-V4_Herlemann2011,0.779069767441861,,1,13.2,,53,1,71,61,10,0.418604651162791,1,,salmonella_subspecies,0.22093,hard_panels,TRUE
+Salmonella enterica subsp. enterica +4,V4_515F-806R_Caporaso2012,0.709775641025641,,1,13.2,,53,1,71,57,14,0.743589743589744,2,,salmonella_subspecies,0.290224,hard_panels,TRUE
+Streptococcus dysgalactiae subsp. equisimilis +3,V3-V4_Herlemann2011,0.927990708478513,,14,58.75,,41,14,239,228,11,0.857142857142857,2,,streptococcus_dysgalactiae_subsp,0.072009,hard_panels,FALSE
+Streptococcus dysgalactiae subsp. equisimilis +3,V4_515F-806R_Caporaso2012,0.887697668185473,,14,58.75,,41,14,239,237,2,0.857142857142857,2,,streptococcus_dysgalactiae_subsp,0.112302,hard_panels,FALSE
+Xanthomonas campestris +3,V3-V4_Herlemann2011,0.702059533386967,,15,87.5,,114,15,350,344,6,0.778761061946903,2,,xanthomonas_campestris_pv,0.29794,hard_panels,FALSE
+Xanthomonas campestris +3,V4_515F-806R_Caporaso2012,0.697281757735976,,15,87.5,,114,15,350,341,9,0.807017543859649,2,,xanthomonas_campestris_pv,0.302718,hard_panels,FALSE
+Acetobacter aceti +3,V3-V4_Herlemann2011,0.980492692126356,,28,58.5,"",28,41,243,230,13,0.0625,2,"",acetobacteraceae,0.019507,locked_test,FALSE
+Acetobacter aceti +3,V4_515F-806R_Caporaso2012,0.980613805155089,,28,58.5,"",28,41,243,238,5,0.0625,2,"",acetobacteraceae,0.019386,locked_test,FALSE
+Actinomyces israelii +3,V3-V4_Herlemann2011,,,7,32.5,insufficient_evidence,7,10,136,121,15,,,assay produced no usable product on at least one side,actinomyces,,locked_test,FALSE
+Actinomyces israelii +3,V4_515F-806R_Caporaso2012,1,,7,32.5,"",7,10,136,127,9,0,0,"",actinomyces,0,locked_test,TRUE
+Bartonella henselae +3,V3-V4_Herlemann2011,1,,4,7.75,"",18,4,36,27,9,0,0,"",bartonella,0,locked_test,TRUE
+Bartonella henselae +3,V4_515F-806R_Caporaso2012,1,,4,7.75,"",18,4,36,29,7,0,0,"",bartonella,0,locked_test,TRUE
+Brucella melitensis +4,V3-V4_Herlemann2011,0.626126126126126,,16,61,"",114,16,311,303,8,0.75,2,"",brucella_ochrobactrum,0.373874,locked_test,FALSE
+Brucella melitensis +4,V4_515F-806R_Caporaso2012,0.616081305309734,,16,61,"",114,16,311,305,6,0.771929824561403,2,"",brucella_ochrobactrum,0.383919,locked_test,FALSE
+Delftia acidovorans +3,V3-V4_Herlemann2011,1,,76,128.75,"",121,76,525,513,12,0,0,"",comamonadaceae,0,locked_test,FALSE
+Delftia acidovorans +3,V4_515F-806R_Caporaso2012,1,,76,128.75,"",121,76,525,514,11,0,0,"",comamonadaceae,0,locked_test,FALSE
+Cutibacterium acnes +3,V3-V4_Herlemann2011,,,8,53.5,insufficient_evidence,152,8,219,1,218,,,assay produced no usable product on at least one side,cutibacterium,,locked_test,FALSE
+Cutibacterium acnes +3,V4_515F-806R_Caporaso2012,,,8,53.5,insufficient_evidence,152,8,219,1,218,,,assay produced no usable product on at least one side,cutibacterium,,locked_test,FALSE
+Elizabethkingia meningoseptica +3,V3-V4_Herlemann2011,1,,32,93.75,"",131,32,377,368,9,0,0,"",flavobacteriaceae,0,locked_test,FALSE
+Elizabethkingia meningoseptica +3,V4_515F-806R_Caporaso2012,1,,32,93.75,"",131,32,377,365,12,0,0,"",flavobacteriaceae,0,locked_test,FALSE
+Francisella tularensis +3,V3-V4_Herlemann2011,0.833333333333333,,5,13.75,"",24,5,63,62,1,0.962962962962963,4,"",francisella,0.166667,locked_test,TRUE
+Francisella tularensis +3,V4_515F-806R_Caporaso2012,0.833333333333333,,5,13.75,"",24,5,63,63,0,0.962962962962963,2,"",francisella,0.166667,locked_test,TRUE
+Fusobacterium nucleatum +3,V3-V4_Herlemann2011,1,,5,37.75,"",113,5,166,159,7,0,0,"",fusobacterium,0,locked_test,TRUE
+Fusobacterium nucleatum +3,V4_515F-806R_Caporaso2012,1,,5,37.75,"",113,5,166,160,6,0,0,"",fusobacterium,0,locked_test,TRUE
+Granulicatella adiacens +3,V3-V4_Herlemann2011,1,,4,42.75,"",28,4,173,171,2,0,0,"",granulicatella,0,locked_test,TRUE
+Granulicatella adiacens +3,V4_515F-806R_Caporaso2012,1,,4,42.75,"",28,4,173,171,2,0,0,"",granulicatella,0,locked_test,TRUE
+Leuconostoc mesenteroides +3,V3-V4_Herlemann2011,1,,103,163.5,"",103,162,656,638,18,0,0,"",leuconostoc,0,locked_test,FALSE
+Leuconostoc mesenteroides +3,V4_515F-806R_Caporaso2012,1,,103,163.5,"",103,162,656,641,15,0,0,"",leuconostoc,0,locked_test,FALSE
+Methylobacterium extorquens +3,V3-V4_Herlemann2011,0.888133435192259,,16,79.25,"",54,16,326,312,14,0.867924528301887,1,"",methylobacterium,0.111867,locked_test,FALSE
+Methylobacterium extorquens +3,V4_515F-806R_Caporaso2012,0.868650114155251,,16,79.25,"",54,16,326,300,26,0.886792452830189,1,"",methylobacterium,0.13135,locked_test,FALSE
+Nocardia farcinica +4,V3-V4_Herlemann2011,1,,53,81,"",103,53,427,421,6,0,0,"",nocardia,0,locked_test,FALSE
+Nocardia farcinica +4,V4_515F-806R_Caporaso2012,1,,53,81,"",103,53,427,416,11,0,0,"",nocardia,0,locked_test,FALSE
+Paenibacillus polymyxa +3,V3-V4_Herlemann2011,1,,107,130,"",123,107,528,499,29,0,0,"",paenibacillus,0,locked_test,FALSE
+Paenibacillus polymyxa +3,V4_515F-806R_Caporaso2012,1,,107,130,"",123,107,528,502,26,0,0,"",paenibacillus,0,locked_test,FALSE
+Porphyromonas gingivalis +3,V3-V4_Herlemann2011,1,,3,12.5,"",27,3,63,63,0,0,0,"",porphyromonas,0,locked_test,TRUE
+Porphyromonas gingivalis +3,V4_515F-806R_Caporaso2012,1,,3,12.5,"",27,3,63,61,2,0,0,"",porphyromonas,0,locked_test,TRUE
+Proteus mirabilis +4,V3-V4_Herlemann2011,0.990451388888889,,58,135.8,"",183,58,692,661,31,0.92090395480226,2,"",proteus_morganellaceae,0.009549,locked_test,FALSE
+Proteus mirabilis +4,V4_515F-806R_Caporaso2012,0.974452554744526,,58,135.8,"",183,58,692,664,28,0.922222222222222,1,"",proteus_morganellaceae,0.025547,locked_test,FALSE
+Agrobacterium tumefaciens +3,V3-V4_Herlemann2011,0.989961352657005,,62,108.5,"",129,62,440,425,15,0.712,3,"",rhizobium_agrobacterium,0.010039,locked_test,FALSE
+Agrobacterium tumefaciens +3,V4_515F-806R_Caporaso2012,0.989885016874657,,62,108.5,"",129,62,440,418,22,0.717741935483871,3,"",rhizobium_agrobacterium,0.010115,locked_test,FALSE
+Rothia mucilaginosa +4,V3-V4_Herlemann2011,1,,24,80.4,"",24,29,406,389,17,0,0,"",rothia_micrococcaceae,0,locked_test,FALSE
+Rothia mucilaginosa +4,V4_515F-806R_Caporaso2012,1,,24,80.4,"",24,29,406,388,18,0,0,"",rothia_micrococcaceae,0,locked_test,FALSE
+Sphingomonas paucimobilis +3,V3-V4_Herlemann2011,0.993421052631579,,7,45.25,"",77,7,189,185,4,0.012987012987013,1,"",sphingomonas,0.006579,locked_test,TRUE
+Sphingomonas paucimobilis +3,V4_515F-806R_Caporaso2012,0.993421052631579,,7,45.25,"",77,7,189,184,5,0.0128205128205128,1,"",sphingomonas,0.006579,locked_test,TRUE
+Stenotrophomonas maltophilia +4,V3-V4_Herlemann2011,0.994897959183673,,29,93.6,"",108,29,471,446,25,0.0101010101010101,1,"",stenotrophomonas,0.005102,locked_test,FALSE
+Stenotrophomonas maltophilia +4,V4_515F-806R_Caporaso2012,0.994949494949495,,29,93.6,"",108,29,471,447,24,0.01,1,"",stenotrophomonas,0.005051,locked_test,FALSE
+Streptomyces griseus +4,V3-V4_Herlemann2011,0.967557251908397,,24,74.2,"",135,24,384,363,21,0.0671641791044776,4,"",streptomyces,0.032443,locked_test,FALSE
+Streptomyces griseus +4,V4_515F-806R_Caporaso2012,0.948076923076923,,24,74.2,"",135,24,384,357,27,0.105263157894737,5,"",streptomyces,0.051923,locked_test,FALSE
+Veillonella parvula +3,V3-V4_Herlemann2011,0.967692307692308,,13,24.5,"",41,13,102,98,4,0.0975609756097561,2,"",veillonella,0.032308,locked_test,FALSE
+Veillonella parvula +3,V4_515F-806R_Caporaso2012,0.904095816464238,,13,24.5,"",41,13,102,99,3,0.585365853658537,3,"",veillonella,0.095904,locked_test,FALSE

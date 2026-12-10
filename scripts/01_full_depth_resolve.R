@@ -1,13 +1,20 @@
 # =============================================================================
 # 01_full_depth_resolve.R
 # Stage 1 of this project's pipeline: build a Regioneer reference_store and one
-# panel per development-tier block from gLM's already-archived raw NCBI
+# panel per block (one tier per run; pass "development", "locked_test", or
+# "hard_panels" as the first CLI arg) from gLM's already-archived raw NCBI
 # records, then run Regioneer's unmodified resolve() engine at FULL available
-# depth for both primer pairs the manuscript already uses. No depth sweep yet
-# (that is Stage 2) and no abstain()/refusal_rule verdict (per the project
-# lead's decision: the 5-habitat depth gate does not cover these taxa, so this
-# project reports ceiling + available-vs-required depth instead, the same
-# quantity Figure 3/D50 already reports).
+# depth for both primer pairs the manuscript already uses.
+#
+# No abstain()/refusal_rule verdict is applied: the 5-habitat depth gate in
+# refusal_rule.tsv does not cover these taxa, so this project reports the
+# measured ceiling/deficit at available depth instead of a three-state
+# verdict. A second stage attempting a depth-sweep "required depth" estimate
+# was built and abandoned as methodologically unsound (see
+# results/STAGE2_ABANDONED.md and the independent statistical audit that
+# confirmed the same conclusion); this script reports a measurement, not an
+# extrapolation. scripts/03_combine_tiers.R combines all three tiers' output
+# and adds a reliability flag for thinly-referenced cells.
 #
 # Field mapping from gLM's raw records to reference_store's required columns
 # (regioneer/R/references.R reference_columns()), each decision stated rather
@@ -17,9 +24,13 @@
 #   genome             <- accession                   (one accession = one copy here)
 #   seq                <- sequence
 #   coords             <- "1-{slen}"                  (already-extracted full extent)
-#   strand             <- "+"                         (as-deposited; ispcr() itself
-#                          searches both strands regardless via strand_policy="both",
-#                          so this is metadata, not a computational input)
+#   strand             <- "+"                         (as-deposited; confirmed by reading
+#                          ispcr_one() directly that it unconditionally searches the forward
+#                          primer on the template as given and the reverse primer
+#                          reverse-complemented -- this is hard-coded, not read from the
+#                          assay's strand_policy field, which print.assay() only displays --
+#                          so the stored strand value here is metadata, not a computational
+#                          input, regardless of mechanism)
 #   copy_id            <- accession                   (one copy per accession here)
 #   provenance_tier    <- "B"                         (implementation plan Stage 2.3:
 #                          Tier A = complete genomes; Tier B = curated full-length 16S

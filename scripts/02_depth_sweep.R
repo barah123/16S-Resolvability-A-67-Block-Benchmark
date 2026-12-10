@@ -41,7 +41,13 @@ TOLERANCE <- 0.01   # frozen, project-wide (D8/D28) -- not chosen here
 N_REPEATS <- 10
 set.seed(20261210)
 
-cache <- readRDS(file.path(OUT_DIR, "stage1_cache.rds"))
+# NOTE: this script is ABANDONED (see results/STAGE2_ABANDONED.md) and kept only as a record
+# of the attempt, per this project's stated discipline of not hiding mistakes. It was written
+# before 01_full_depth_resolve.R was refactored to run per-tier with suffixed cache filenames;
+# pass the tier name to match (defaults to "development", the tier it was originally run on).
+TIER_FOR_SWEEP <- commandArgs(trailingOnly = TRUE)[1]
+if (is.na(TIER_FOR_SWEEP) || !nzchar(TIER_FOR_SWEEP)) TIER_FOR_SWEEP <- "development"
+cache <- readRDS(file.path(OUT_DIR, sprintf("stage1_cache_%s.rds", TIER_FOR_SWEEP)))
 store <- cache$store; panels <- cache$panels; assays <- cache$assays; obs_cache <- cache$obs_cache
 
 store_dt <- data.table::as.data.table(store)

@@ -42,7 +42,7 @@ directory indefinitely.
 
 ## The full block universe (confirmed by reading each tier's own files directly)
 
-**Development set, 30 blocks** (`phase2_pilot/blocks_full.json`) — made every design
+**Development set, 31 blocks** (`phase2_pilot/blocks_full.json`) — made every design
 decision in gLM's own study, so treat as the less independent tier here too:
 acinetobacter, aeromonas, bacillus_cereus_group, bacteroides,
 bifidobacterium_longum_subsp, bifidobacterium_species, bordetella, borrelia,
@@ -68,7 +68,9 @@ lactobacillus_delbrueckii_subsp, lactococcus_lactis_subsp, mycobacterium_abscess
 nostoc_anabaena, pectobacterium_dickeya, pseudomonas_fluorescens_group,
 salmonella_subspecies, streptococcus_dysgalactiae_subsp, xanthomonas_campestris_pv
 
-67 blocks total. Scope confirmed with the project lead: run all of them, not a curated
+68 blocks total (31+22+15; corrected from an earlier miscount of 30/67 -- caught by
+independent review, see `results/` for the verification). Scope confirmed with the project
+lead: run all of them, not a curated
 subset — the data is already fetched for the full set either way, so narrowing wouldn't
 save real cost, only comprehensiveness.
 
